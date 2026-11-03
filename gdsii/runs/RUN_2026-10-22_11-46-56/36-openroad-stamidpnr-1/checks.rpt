@@ -1,0 +1,805 @@
+
+===========================================================================
+report_checks -unconstrained
+===========================================================================
+======================= nom_tt_025C_1v80 Corner ===================================
+
+Startpoint: rst_ (input port clocked by clk)
+Endpoint: _1936_ (recovery check against rising-edge clock clk)
+Path Group: asynchronous
+Path Type: max
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock network delay (propagated)
+                                  2.000000    2.000000 ^ input external delay
+     1    0.003345    0.022090    0.012816    2.012815 ^ rst_ (in)
+                                                         rst_ (net)
+                      0.022090    0.000000    2.012815 ^ input4/A (sky130_fd_sc_hd__clkdlybuf4s25_1)
+     1    0.011627    0.126820    0.311401    2.324216 ^ input4/X (sky130_fd_sc_hd__clkdlybuf4s25_1)
+                                                         net4 (net)
+                      0.126820    0.000280    2.324496 ^ wire504/A (sky130_fd_sc_hd__buf_4)
+     1    0.036650    0.108587    0.198825    2.523321 ^ wire504/X (sky130_fd_sc_hd__buf_4)
+                                                         net504 (net)
+                      0.108694    0.002906    2.526227 ^ fanout499/A (sky130_fd_sc_hd__clkdlybuf4s25_1)
+     2    0.022397    0.230742    0.420165    2.946392 ^ fanout499/X (sky130_fd_sc_hd__clkdlybuf4s25_1)
+                                                         net499 (net)
+                      0.230742    0.000038    2.946430 ^ load_slew503/A (sky130_fd_sc_hd__clkbuf_2)
+     2    0.022810    0.130342    0.233052    3.179482 ^ load_slew503/X (sky130_fd_sc_hd__clkbuf_2)
+                                                         net503 (net)
+                      0.130346    0.001095    3.180577 ^ wire500/A (sky130_fd_sc_hd__buf_4)
+     2    0.038944    0.114512    0.203910    3.384487 ^ wire500/X (sky130_fd_sc_hd__buf_4)
+                                                         net500 (net)
+                      0.114715    0.003466    3.387954 ^ fanout488/A (sky130_fd_sc_hd__clkdlybuf4s25_1)
+     3    0.030374    0.308544    0.479702    3.867656 ^ fanout488/X (sky130_fd_sc_hd__clkdlybuf4s25_1)
+                                                         net488 (net)
+                      0.308544    0.001190    3.868846 ^ wire489/A (sky130_fd_sc_hd__buf_4)
+     3    0.038843    0.116070    0.251820    4.120666 ^ wire489/X (sky130_fd_sc_hd__buf_4)
+                                                         net489 (net)
+                      0.116131    0.002621    4.123287 ^ fanout484/A (sky130_fd_sc_hd__clkdlybuf4s25_1)
+     6    0.026318    0.268938    0.451285    4.574572 ^ fanout484/X (sky130_fd_sc_hd__clkdlybuf4s25_1)
+                                                         net484 (net)
+                      0.268938    0.000023    4.574594 ^ load_slew485/A (sky130_fd_sc_hd__buf_4)
+     1    0.037485    0.112160    0.241072    4.815667 ^ load_slew485/X (sky130_fd_sc_hd__buf_4)
+                                                         net485 (net)
+                      0.112286    0.003206    4.818873 ^ fanout482/A (sky130_fd_sc_hd__clkdlybuf4s25_1)
+     5    0.023300    0.239441    0.428311    5.247184 ^ fanout482/X (sky130_fd_sc_hd__clkdlybuf4s25_1)
+                                                         net482 (net)
+                      0.239441    0.000083    5.247267 ^ fanout480/A (sky130_fd_sc_hd__clkdlybuf4s25_1)
+     4    0.023045    0.237030    0.459386    5.706654 ^ fanout480/X (sky130_fd_sc_hd__clkdlybuf4s25_1)
+                                                         net480 (net)
+                      0.237030    0.000004    5.706657 ^ fanout479/A (sky130_fd_sc_hd__clkdlybuf4s25_1)
+     5    0.022009    0.226941    0.451655    6.158312 ^ fanout479/X (sky130_fd_sc_hd__clkdlybuf4s25_1)
+                                                         net479 (net)
+                      0.226941    0.000109    6.158422 ^ _1936_/RESET_B (sky130_fd_sc_hd__dfrtp_2)
+                                              6.158422   data arrival time
+
+                                 10.000000   10.000000   clock clk (rise edge)
+                                  0.000000   10.000000   clock source latency
+     1    0.104179    0.471360    0.322437   10.322437 ^ clk (in)
+                                                         clk (net)
+                      0.473249    0.000000   10.322437 ^ clkbuf_0_clk/A (sky130_fd_sc_hd__clkbuf_16)
+     2    0.054429    0.079580    0.251070   10.573507 ^ clkbuf_0_clk/X (sky130_fd_sc_hd__clkbuf_16)
+                                                         clknet_0_clk (net)
+                      0.079580    0.000745   10.574253 ^ clkbuf_1_0_0_clk/A (sky130_fd_sc_hd__clkbuf_8)
+     2    0.018089    0.048357    0.134737   10.708989 ^ clkbuf_1_0_0_clk/X (sky130_fd_sc_hd__clkbuf_8)
+                                                         clknet_1_0_0_clk (net)
+                      0.048357    0.000016   10.709005 ^ clkbuf_2_1_0_clk/A (sky130_fd_sc_hd__clkbuf_8)
+     4    0.033223    0.071264    0.142144   10.851150 ^ clkbuf_2_1_0_clk/X (sky130_fd_sc_hd__clkbuf_8)
+                                                         clknet_2_1_0_clk (net)
+                      0.071272    0.000846   10.851995 ^ clkbuf_4_4_0_clk/A (sky130_fd_sc_hd__clkbuf_8)
+     5    0.076062    0.138215    0.195360   11.047356 ^ clkbuf_4_4_0_clk/X (sky130_fd_sc_hd__clkbuf_8)
+                                                         clknet_4_4_0_clk (net)
+                      0.139887    0.011430   11.058785 ^ _1936_/CLK (sky130_fd_sc_hd__dfrtp_2)
+                                 -0.250000   10.808785   clock uncertainty
+                                  0.000000   10.808785   clock reconvergence pessimism
+                                  0.194896   11.003681   library recovery time
+                                             11.003681   data required time
+---------------------------------------------------------------------------------------------
+                                             11.003681   data required time
+                                             -6.158422   data arrival time
+---------------------------------------------------------------------------------------------
+                                              4.845260   slack (MET)
+
+
+Startpoint: _1938_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _1887_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+     1    0.104179    0.471360    0.356378    0.356378 ^ clk (in)
+                                                         clk (net)
+                      0.473249    0.000000    0.356378 ^ clkbuf_0_clk/A (sky130_fd_sc_hd__clkbuf_16)
+     2    0.054429    0.079580    0.277499    0.633876 ^ clkbuf_0_clk/X (sky130_fd_sc_hd__clkbuf_16)
+                                                         clknet_0_clk (net)
+                      0.079580    0.000824    0.634701 ^ clkbuf_1_0_0_clk/A (sky130_fd_sc_hd__clkbuf_8)
+     2    0.018089    0.048357    0.148919    0.783620 ^ clkbuf_1_0_0_clk/X (sky130_fd_sc_hd__clkbuf_8)
+                                                         clknet_1_0_0_clk (net)
+                      0.048357    0.000018    0.783638 ^ clkbuf_2_1_0_clk/A (sky130_fd_sc_hd__clkbuf_8)
+     4    0.033223    0.071264    0.157107    0.940744 ^ clkbuf_2_1_0_clk/X (sky130_fd_sc_hd__clkbuf_8)
+                                                         clknet_2_1_0_clk (net)
+                      0.071264    0.000025    0.940769 ^ clkbuf_4_6_0_clk/A (sky130_fd_sc_hd__clkbuf_8)
+     5    0.087388    0.156409    0.228374    1.169144 ^ clkbuf_4_6_0_clk/X (sky130_fd_sc_hd__clkbuf_8)
+                                                         clknet_4_6_0_clk (net)
+                      0.158802    0.016078    1.185222 ^ _1938_/CLK (sky130_fd_sc_hd__dfrtp_2)
+     3    0.013563    0.065105    0.482055    1.667277 v _1938_/Q (sky130_fd_sc_hd__dfrtp_2)
+                                                         alu1.opcode[2] (net)
+                      0.065105    0.000092    1.667369 v fanout454/A (sky130_fd_sc_hd__clkdlybuf4s25_1)
+    10    0.034794    0.258846    0.447604    2.114973 v fanout454/X (sky130_fd_sc_hd__clkdlybuf4s25_1)
+                                                         net454 (net)
+                      0.258846    0.000096    2.115069 v _1006_/C (sky130_fd_sc_hd__and3b_2)
+     2    0.011040    0.057852    0.348509    2.463578 v _1006_/X (sky130_fd_sc_hd__and3b_2)
+                                                         _0353_ (net)
+                      0.057852    0.000024    2.463601 v _1009_/B (sky130_fd_sc_hd__or3_2)
+     2    0.024198    0.138393    0.569212    3.032813 v _1009_/X (sky130_fd_sc_hd__or3_2)
+                                                         _0356_ (net)
+                      0.138393    0.000062    3.032875 v fanout51/A (sky130_fd_sc_hd__clkdlybuf4s25_1)
+     2    0.014306    0.115876    0.364945    3.397820 v fanout51/X (sky130_fd_sc_hd__clkdlybuf4s25_1)
+                                                         net51 (net)
+                      0.115876    0.000019    3.397839 v fanout50/A (sky130_fd_sc_hd__clkdlybuf4s25_1)
+     5    0.026976    0.203088    0.427281    3.825120 v fanout50/X (sky130_fd_sc_hd__clkdlybuf4s25_1)
+                                                         net50 (net)
+                      0.203088    0.000042    3.825162 v fanout47/A (sky130_fd_sc_hd__clkdlybuf4s25_1)
+     2    0.008987    0.079629    0.357973    4.183135 v fanout47/X (sky130_fd_sc_hd__clkdlybuf4s25_1)
+                                                         net47 (net)
+                      0.079629    0.000005    4.183140 v _1010_/A (sky130_fd_sc_hd__inv_2)
+     1    0.003098    0.031325    0.056094    4.239233 ^ _1010_/Y (sky130_fd_sc_hd__inv_2)
+                                                         _0357_ (net)
+                      0.031325    0.000009    4.239243 ^ _1689_/C (sky130_fd_sc_hd__and3_4)
+     3    0.064554    0.198878    0.319853    4.559095 ^ _1689_/X (sky130_fd_sc_hd__and3_4)
+                                                         _0311_ (net)
+                      0.199174    0.006519    4.565614 ^ wire42/A (sky130_fd_sc_hd__buf_12)
+     2    0.152719    0.179518    0.233670    4.799284 ^ wire42/X (sky130_fd_sc_hd__buf_12)
+                                                         net42 (net)
+                      0.184975    0.025473    4.824758 ^ fanout33/A (sky130_fd_sc_hd__clkdlybuf4s25_1)
+     2    0.020536    0.212761    0.427732    5.252489 ^ fanout33/X (sky130_fd_sc_hd__clkdlybuf4s25_1)
+                                                         net33 (net)
+                      0.212761    0.000699    5.253188 ^ wire37/A (sky130_fd_sc_hd__buf_4)
+     2    0.038210    0.113396    0.226233    5.479421 ^ wire37/X (sky130_fd_sc_hd__buf_4)
+                                                         net37 (net)
+                      0.113599    0.003308    5.482728 ^ fanout32/A (sky130_fd_sc_hd__clkdlybuf4s25_1)
+     5    0.036597    0.369484    0.523135    6.005864 ^ fanout32/X (sky130_fd_sc_hd__clkdlybuf4s25_1)
+                                                         net32 (net)
+                      0.369484    0.000009    6.005872 ^ _1710_/S (sky130_fd_sc_hd__mux2_1)
+     1    0.003043    0.058207    0.379536    6.385409 v _1710_/X (sky130_fd_sc_hd__mux2_1)
+                                                         _0088_ (net)
+                      0.058207    0.000012    6.385421 v _1887_/D (sky130_fd_sc_hd__dfrtp_2)
+                                              6.385421   data arrival time
+
+                                 10.000000   10.000000   clock clk (rise edge)
+                                  0.000000   10.000000   clock source latency
+     1    0.104179    0.471360    0.322437   10.322437 ^ clk (in)
+                                                         clk (net)
+                      0.473249    0.000000   10.322437 ^ clkbuf_0_clk/A (sky130_fd_sc_hd__clkbuf_16)
+     2    0.054429    0.079580    0.251070   10.573507 ^ clkbuf_0_clk/X (sky130_fd_sc_hd__clkbuf_16)
+                                                         clknet_0_clk (net)
+                      0.079844    0.002323   10.575831 ^ clkbuf_1_1_0_clk/A (sky130_fd_sc_hd__clkbuf_8)
+     2    0.092226    0.163920    0.214776   10.790606 ^ clkbuf_1_1_0_clk/X (sky130_fd_sc_hd__clkbuf_8)
+                                                         clknet_1_1_0_clk (net)
+                      0.163920    0.000037   10.790645 ^ clkbuf_2_3_0_clk/A (sky130_fd_sc_hd__clkbuf_8)
+     4    0.038705    0.080438    0.186840   10.977484 ^ clkbuf_2_3_0_clk/X (sky130_fd_sc_hd__clkbuf_8)
+                                                         clknet_2_3_0_clk (net)
+                      0.080454    0.001206   10.978690 ^ clkbuf_4_15_0_clk/A (sky130_fd_sc_hd__clkbuf_8)
+     5    0.050166    0.097918    0.171792   11.150482 ^ clkbuf_4_15_0_clk/X (sky130_fd_sc_hd__clkbuf_8)
+                                                         clknet_4_15_0_clk (net)
+                      0.098238    0.004263   11.154746 ^ _1887_/CLK (sky130_fd_sc_hd__dfrtp_2)
+                                 -0.250000   10.904746   clock uncertainty
+                                  0.060369   10.965116   clock reconvergence pessimism
+                                 -0.108957   10.856159   library setup time
+                                             10.856159   data required time
+---------------------------------------------------------------------------------------------
+                                             10.856159   data required time
+                                             -6.385421   data arrival time
+---------------------------------------------------------------------------------------------
+                                              4.470738   slack (MET)
+
+
+
+
+===========================================================================
+report_checks --slack_max -0.01
+============================================================================
+======================= nom_tt_025C_1v80 Corner ===================================
+
+No paths found.
+
+
+===========================================================================
+ report_check_types -max_slew -max_cap -max_fanout -violators
+============================================================================
+======================= nom_tt_025C_1v80 Corner ===================================
+
+max slew
+
+Pin                                        Limit        Slew       Slack
+------------------------------------------------------------------------
+sram_macro5/addr0[2]                    0.040000    0.686236   -0.646236 (VIOLATED)
+sram_macro5/addr0[1]                    0.040000    0.684175   -0.644175 (VIOLATED)
+sram_macro4/addr0[0]                    0.040000    0.683106   -0.643106 (VIOLATED)
+sram_macro5/addr0[0]                    0.040000    0.682974   -0.642974 (VIOLATED)
+sram_macro4/addr0[2]                    0.040000    0.681739   -0.641739 (VIOLATED)
+sram_macro4/addr0[1]                    0.040000    0.681240   -0.641240 (VIOLATED)
+sram_macro6/addr0[2]                    0.040000    0.679969   -0.639969 (VIOLATED)
+sram_macro6/addr0[0]                    0.040000    0.679660   -0.639660 (VIOLATED)
+sram_macro6/addr0[1]                    0.040000    0.679471   -0.639471 (VIOLATED)
+sram_macro7/addr0[0]                    0.040000    0.675383   -0.635383 (VIOLATED)
+sram_macro7/addr0[1]                    0.040000    0.668441   -0.628441 (VIOLATED)
+sram_macro7/addr0[2]                    0.040000    0.664009   -0.624009 (VIOLATED)
+sram_macro1/addr0[2]                    0.040000    0.595816   -0.555816 (VIOLATED)
+sram_macro2/addr0[0]                    0.040000    0.595157   -0.555157 (VIOLATED)
+sram_macro1/addr0[1]                    0.040000    0.594963   -0.554963 (VIOLATED)
+sram_macro0/addr0[1]                    0.040000    0.594702   -0.554702 (VIOLATED)
+sram_macro0/addr0[0]                    0.040000    0.594606   -0.554606 (VIOLATED)
+sram_macro1/addr0[0]                    0.040000    0.594512   -0.554512 (VIOLATED)
+sram_macro0/addr0[2]                    0.040000    0.594468   -0.554468 (VIOLATED)
+sram_macro2/addr0[1]                    0.040000    0.594381   -0.554381 (VIOLATED)
+sram_macro2/addr0[2]                    0.040000    0.594149   -0.554149 (VIOLATED)
+sram_macro1/addr0[3]                    0.040000    0.520437   -0.480437 (VIOLATED)
+sram_macro5/addr0[3]                    0.040000    0.518996   -0.478996 (VIOLATED)
+sram_macro0/addr0[3]                    0.040000    0.518152   -0.478152 (VIOLATED)
+sram_macro2/addr0[3]                    0.040000    0.518129   -0.478129 (VIOLATED)
+sram_macro6/addr0[3]                    0.040000    0.517712   -0.477712 (VIOLATED)
+sram_macro4/addr0[3]                    0.040000    0.515378   -0.475378 (VIOLATED)
+sram_macro1/addr0[4]                    0.040000    0.513691   -0.473691 (VIOLATED)
+sram_macro2/addr0[4]                    0.040000    0.513620   -0.473620 (VIOLATED)
+sram_macro7/addr0[3]                    0.040000    0.512232   -0.472232 (VIOLATED)
+sram_macro0/addr0[4]                    0.040000    0.512170   -0.472170 (VIOLATED)
+sram_macro5/addr0[4]                    0.040000    0.511077   -0.471077 (VIOLATED)
+sram_macro6/addr0[4]                    0.040000    0.508020   -0.468020 (VIOLATED)
+sram_macro4/addr0[4]                    0.040000    0.507610   -0.467610 (VIOLATED)
+sram_macro7/addr0[4]                    0.040000    0.503816   -0.463816 (VIOLATED)
+sram_macro3/addr0[4]                    0.040000    0.393636   -0.353636 (VIOLATED)
+sram_macro3/addr0[3]                    0.040000    0.393616   -0.353616 (VIOLATED)
+sram_macro3/addr0[0]                    0.040000    0.355397   -0.315397 (VIOLATED)
+sram_macro3/addr0[1]                    0.040000    0.352592   -0.312592 (VIOLATED)
+sram_macro3/addr0[2]                    0.040000    0.346750   -0.306750 (VIOLATED)
+sram_macro6/clk0                        0.750000    0.803553   -0.053553 (VIOLATED)
+wire192/A                               0.750000    0.756575   -0.006575 (VIOLATED)
+wire193/X                               0.750000    0.750604   -0.000604 (VIOLATED)
+
+max capacitance
+
+Pin                                        Limit         Cap       Slack
+------------------------------------------------------------------------
+sram_macro2/dout0[2]                    0.027560    0.083486   -0.055926 (VIOLATED)
+sram_macro2/dout0[3]                    0.027560    0.082993   -0.055433 (VIOLATED)
+sram_macro2/dout0[1]                    0.027560    0.081469   -0.053909 (VIOLATED)
+sram_macro2/dout0[0]                    0.027560    0.080784   -0.053224 (VIOLATED)
+sram_macro2/dout0[5]                    0.027560    0.079502   -0.051942 (VIOLATED)
+sram_macro0/dout0[4]                    0.027560    0.078888   -0.051328 (VIOLATED)
+sram_macro1/dout0[4]                    0.027560    0.078729   -0.051169 (VIOLATED)
+sram_macro1/dout0[6]                    0.027560    0.078725   -0.051165 (VIOLATED)
+sram_macro0/dout0[0]                    0.027560    0.078685   -0.051125 (VIOLATED)
+sram_macro1/dout0[3]                    0.027560    0.078619   -0.051059 (VIOLATED)
+sram_macro0/dout0[3]                    0.027560    0.078611   -0.051051 (VIOLATED)
+sram_macro1/dout0[1]                    0.027560    0.078504   -0.050944 (VIOLATED)
+sram_macro1/dout0[5]                    0.027560    0.078500   -0.050940 (VIOLATED)
+sram_macro1/dout0[0]                    0.027560    0.078442   -0.050882 (VIOLATED)
+sram_macro1/dout0[2]                    0.027560    0.078397   -0.050837 (VIOLATED)
+sram_macro0/dout0[1]                    0.027560    0.078282   -0.050722 (VIOLATED)
+sram_macro1/dout0[7]                    0.027560    0.078238   -0.050678 (VIOLATED)
+sram_macro0/dout0[2]                    0.027560    0.078165   -0.050605 (VIOLATED)
+sram_macro0/dout0[5]                    0.027560    0.078135   -0.050575 (VIOLATED)
+sram_macro0/dout0[6]                    0.027560    0.078117   -0.050557 (VIOLATED)
+sram_macro0/dout0[7]                    0.027560    0.078111   -0.050551 (VIOLATED)
+sram_macro2/dout0[4]                    0.027560    0.072408   -0.044848 (VIOLATED)
+sram_macro2/dout0[6]                    0.027560    0.067093   -0.039533 (VIOLATED)
+sram_macro2/dout0[7]                    0.027560    0.066182   -0.038622 (VIOLATED)
+sram_macro4/dout0[5]                    0.027560    0.042546   -0.014986 (VIOLATED)
+sram_macro4/dout0[3]                    0.027560    0.041021   -0.013461 (VIOLATED)
+sram_macro7/dout0[1]                    0.027560    0.040574   -0.013014 (VIOLATED)
+sram_macro4/dout0[7]                    0.027560    0.040558   -0.012998 (VIOLATED)
+sram_macro7/dout0[0]                    0.027560    0.040548   -0.012988 (VIOLATED)
+sram_macro4/dout0[2]                    0.027560    0.040519   -0.012959 (VIOLATED)
+sram_macro4/dout0[4]                    0.027560    0.040020   -0.012460 (VIOLATED)
+sram_macro6/dout0[7]                    0.027560    0.039783   -0.012223 (VIOLATED)
+sram_macro6/dout0[5]                    0.027560    0.039768   -0.012208 (VIOLATED)
+sram_macro5/dout0[1]                    0.027560    0.039747   -0.012187 (VIOLATED)
+sram_macro4/dout0[1]                    0.027560    0.039739   -0.012179 (VIOLATED)
+sram_macro6/dout0[6]                    0.027560    0.039716   -0.012156 (VIOLATED)
+sram_macro5/dout0[2]                    0.027560    0.039696   -0.012136 (VIOLATED)
+sram_macro6/dout0[4]                    0.027560    0.039641   -0.012081 (VIOLATED)
+sram_macro6/dout0[3]                    0.027560    0.039613   -0.012053 (VIOLATED)
+sram_macro7/dout0[3]                    0.027560    0.039589   -0.012029 (VIOLATED)
+sram_macro5/dout0[6]                    0.027560    0.039470   -0.011910 (VIOLATED)
+sram_macro5/dout0[7]                    0.027560    0.039458   -0.011898 (VIOLATED)
+sram_macro5/dout0[3]                    0.027560    0.039447   -0.011887 (VIOLATED)
+sram_macro4/dout0[6]                    0.027560    0.039343   -0.011783 (VIOLATED)
+sram_macro6/dout0[0]                    0.027560    0.039327   -0.011767 (VIOLATED)
+sram_macro6/dout0[2]                    0.027560    0.039308   -0.011748 (VIOLATED)
+sram_macro4/dout0[0]                    0.027560    0.039305   -0.011745 (VIOLATED)
+sram_macro6/dout0[1]                    0.027560    0.039281   -0.011721 (VIOLATED)
+sram_macro5/dout0[0]                    0.027560    0.039226   -0.011666 (VIOLATED)
+sram_macro5/dout0[4]                    0.027560    0.039206   -0.011646 (VIOLATED)
+sram_macro5/dout0[5]                    0.027560    0.039158   -0.011598 (VIOLATED)
+sram_macro7/dout0[2]                    0.027560    0.037831   -0.010271 (VIOLATED)
+sram_macro3/dout0[0]                    0.027560    0.036985   -0.009425 (VIOLATED)
+sram_macro7/dout0[4]                    0.027560    0.036009   -0.008449 (VIOLATED)
+sram_macro3/dout0[1]                    0.027560    0.032874   -0.005314 (VIOLATED)
+sram_macro7/dout0[7]                    0.027560    0.032239   -0.004679 (VIOLATED)
+sram_macro7/dout0[6]                    0.027560    0.031895   -0.004335 (VIOLATED)
+sram_macro3/dout0[2]                    0.027560    0.031498   -0.003938 (VIOLATED)
+sram_macro3/dout0[3]                    0.027560    0.028701   -0.001141 (VIOLATED)
+sram_macro7/dout0[5]                    0.027560    0.028624   -0.001064 (VIOLATED)
+
+
+
+===========================================================================
+report_parasitic_annotation -report_unannotated
+============================================================================
+Found 203 unannotated drivers.
+ clkload0/X
+ clkload1/X
+ clkload2/X
+ sram_macro0/dout1[0]
+ sram_macro0/dout1[1]
+ sram_macro0/dout1[2]
+ sram_macro0/dout1[3]
+ sram_macro0/dout1[4]
+ sram_macro0/dout1[5]
+ sram_macro0/dout1[6]
+ sram_macro0/dout1[7]
+ sram_macro0_537/HI
+ sram_macro0_538/HI
+ sram_macro0_539/HI
+ sram_macro0_540/HI
+ sram_macro0_541/HI
+ sram_macro0_542/HI
+ sram_macro0_543/HI
+ sram_macro0_544/HI
+ sram_macro0_545/HI
+ sram_macro0_546/HI
+ sram_macro0_547/HI
+ sram_macro0_548/HI
+ sram_macro0_549/HI
+ sram_macro0_550/HI
+ sram_macro0_551/HI
+ sram_macro0_657/LO
+ sram_macro0_658/LO
+ sram_macro1/dout1[0]
+ sram_macro1/dout1[1]
+ sram_macro1/dout1[2]
+ sram_macro1/dout1[3]
+ sram_macro1/dout1[4]
+ sram_macro1/dout1[5]
+ sram_macro1/dout1[6]
+ sram_macro1/dout1[7]
+ sram_macro1_552/HI
+ sram_macro1_553/HI
+ sram_macro1_554/HI
+ sram_macro1_555/HI
+ sram_macro1_556/HI
+ sram_macro1_557/HI
+ sram_macro1_558/HI
+ sram_macro1_559/HI
+ sram_macro1_560/HI
+ sram_macro1_561/HI
+ sram_macro1_562/HI
+ sram_macro1_563/HI
+ sram_macro1_564/HI
+ sram_macro1_565/HI
+ sram_macro1_566/HI
+ sram_macro1_659/LO
+ sram_macro1_660/LO
+ sram_macro2/dout1[0]
+ sram_macro2/dout1[1]
+ sram_macro2/dout1[2]
+ sram_macro2/dout1[3]
+ sram_macro2/dout1[4]
+ sram_macro2/dout1[5]
+ sram_macro2/dout1[6]
+ sram_macro2/dout1[7]
+ sram_macro2_567/HI
+ sram_macro2_568/HI
+ sram_macro2_569/HI
+ sram_macro2_570/HI
+ sram_macro2_571/HI
+ sram_macro2_572/HI
+ sram_macro2_573/HI
+ sram_macro2_574/HI
+ sram_macro2_575/HI
+ sram_macro2_576/HI
+ sram_macro2_577/HI
+ sram_macro2_578/HI
+ sram_macro2_579/HI
+ sram_macro2_580/HI
+ sram_macro2_581/HI
+ sram_macro2_661/LO
+ sram_macro2_662/LO
+ sram_macro3/dout1[0]
+ sram_macro3/dout1[1]
+ sram_macro3/dout1[2]
+ sram_macro3/dout1[3]
+ sram_macro3/dout1[4]
+ sram_macro3/dout1[5]
+ sram_macro3/dout1[6]
+ sram_macro3/dout1[7]
+ sram_macro3_582/HI
+ sram_macro3_583/HI
+ sram_macro3_584/HI
+ sram_macro3_585/HI
+ sram_macro3_586/HI
+ sram_macro3_587/HI
+ sram_macro3_588/HI
+ sram_macro3_589/HI
+ sram_macro3_590/HI
+ sram_macro3_591/HI
+ sram_macro3_592/HI
+ sram_macro3_593/HI
+ sram_macro3_594/HI
+ sram_macro3_595/HI
+ sram_macro3_596/HI
+ sram_macro3_663/LO
+ sram_macro3_664/LO
+ sram_macro4/dout1[0]
+ sram_macro4/dout1[1]
+ sram_macro4/dout1[2]
+ sram_macro4/dout1[3]
+ sram_macro4/dout1[4]
+ sram_macro4/dout1[5]
+ sram_macro4/dout1[6]
+ sram_macro4/dout1[7]
+ sram_macro4_597/HI
+ sram_macro4_598/HI
+ sram_macro4_599/HI
+ sram_macro4_600/HI
+ sram_macro4_601/HI
+ sram_macro4_602/HI
+ sram_macro4_603/HI
+ sram_macro4_604/HI
+ sram_macro4_605/HI
+ sram_macro4_606/HI
+ sram_macro4_607/HI
+ sram_macro4_608/HI
+ sram_macro4_609/HI
+ sram_macro4_610/HI
+ sram_macro4_611/HI
+ sram_macro4_665/LO
+ sram_macro4_666/LO
+ sram_macro5/dout1[0]
+ sram_macro5/dout1[1]
+ sram_macro5/dout1[2]
+ sram_macro5/dout1[3]
+ sram_macro5/dout1[4]
+ sram_macro5/dout1[5]
+ sram_macro5/dout1[6]
+ sram_macro5/dout1[7]
+ sram_macro5_612/HI
+ sram_macro5_613/HI
+ sram_macro5_614/HI
+ sram_macro5_615/HI
+ sram_macro5_616/HI
+ sram_macro5_617/HI
+ sram_macro5_618/HI
+ sram_macro5_619/HI
+ sram_macro5_620/HI
+ sram_macro5_621/HI
+ sram_macro5_622/HI
+ sram_macro5_623/HI
+ sram_macro5_624/HI
+ sram_macro5_625/HI
+ sram_macro5_626/HI
+ sram_macro5_667/LO
+ sram_macro5_668/LO
+ sram_macro6/dout1[0]
+ sram_macro6/dout1[1]
+ sram_macro6/dout1[2]
+ sram_macro6/dout1[3]
+ sram_macro6/dout1[4]
+ sram_macro6/dout1[5]
+ sram_macro6/dout1[6]
+ sram_macro6/dout1[7]
+ sram_macro6_627/HI
+ sram_macro6_628/HI
+ sram_macro6_629/HI
+ sram_macro6_630/HI
+ sram_macro6_631/HI
+ sram_macro6_632/HI
+ sram_macro6_633/HI
+ sram_macro6_634/HI
+ sram_macro6_635/HI
+ sram_macro6_636/HI
+ sram_macro6_637/HI
+ sram_macro6_638/HI
+ sram_macro6_639/HI
+ sram_macro6_640/HI
+ sram_macro6_641/HI
+ sram_macro6_669/LO
+ sram_macro6_670/LO
+ sram_macro7/dout1[0]
+ sram_macro7/dout1[1]
+ sram_macro7/dout1[2]
+ sram_macro7/dout1[3]
+ sram_macro7/dout1[4]
+ sram_macro7/dout1[5]
+ sram_macro7/dout1[6]
+ sram_macro7/dout1[7]
+ sram_macro7_642/HI
+ sram_macro7_643/HI
+ sram_macro7_644/HI
+ sram_macro7_645/HI
+ sram_macro7_646/HI
+ sram_macro7_647/HI
+ sram_macro7_648/HI
+ sram_macro7_649/HI
+ sram_macro7_650/HI
+ sram_macro7_651/HI
+ sram_macro7_652/HI
+ sram_macro7_653/HI
+ sram_macro7_654/HI
+ sram_macro7_655/HI
+ sram_macro7_656/HI
+ sram_macro7_671/LO
+ sram_macro7_672/LO
+Found 0 partially unannotated drivers.
+
+===========================================================================
+max slew violation count 43
+Writing metric design__max_slew_violation__count__corner:nom_tt_025C_1v80: 43
+max fanout violation count 0
+Writing metric design__max_fanout_violation__count__corner:nom_tt_025C_1v80: 0
+max cap violation count 60
+Writing metric design__max_cap_violation__count__corner:nom_tt_025C_1v80: 60
+============================================================================
+
+===========================================================================
+check_setup -verbose -unconstrained_endpoints -multiple_clock -no_clock -no_input_delay -loops -generated_clocks
+===========================================================================
+Warning: There are 83 unclocked register/latch pins.
+  _1944_/CLK
+  _1945_/CLK
+  _1946_/CLK
+  _1947_/CLK
+  _1948_/CLK
+  _1949_/CLK
+  _1950_/CLK
+  _1951_/CLK
+  _1952_/CLK
+  _1953_/CLK
+  _1954_/CLK
+  _1955_/CLK
+  _1956_/CLK
+  _1957_/CLK
+  _1958_/CLK
+  _1959_/CLK
+  _1960_/CLK
+  _1961_/CLK
+  _1962_/CLK
+  _1963_/CLK
+  _1964_/CLK
+  _1965_/CLK
+  _1966_/CLK
+  _1967_/CLK
+  _1968_/CLK
+  _1969_/CLK
+  _1970_/CLK
+  _1971_/CLK
+  _1972_/CLK
+  _1973_/CLK
+  _1974_/CLK
+  _1975_/CLK
+  _1976_/CLK
+  _1977_/CLK
+  _1978_/CLK
+  _1979_/CLK
+  _1980_/CLK
+  _1981_/CLK
+  _1982_/CLK
+  _1983_/CLK
+  _1984_/CLK
+  _1985_/CLK
+  _1986_/CLK
+  _1987_/CLK
+  _1988_/CLK
+  _1989_/CLK
+  _1990_/CLK
+  _1991_/CLK
+  _1992_/CLK
+  _1993_/CLK
+  _1994_/CLK
+  _1995_/CLK
+  _1996_/CLK
+  _1997_/CLK
+  _1998_/CLK
+  _1999_/CLK
+  _2000_/CLK
+  _2001_/CLK
+  _2002_/CLK
+  _2003_/CLK
+  _2004_/CLK
+  _2005_/CLK
+  _2006_/CLK
+  _2007_/CLK
+  _2008_/CLK
+  _2009_/CLK
+  _2010_/CLK
+  sram_macro0/clk0
+  sram_macro0/clk1
+  sram_macro1/clk0
+  sram_macro1/clk1
+  sram_macro2/clk0
+  sram_macro2/clk1
+  sram_macro3/clk0
+  sram_macro3/clk1
+  sram_macro4/clk0
+  sram_macro4/clk1
+  sram_macro5/clk0
+  sram_macro5/clk1
+  sram_macro6/clk0
+  sram_macro6/clk1
+  sram_macro7/clk0
+  sram_macro7/clk1
+Warning: There are 188 unconstrained endpoints.
+  load_ir
+  _1944_/D
+  _1945_/D
+  _1946_/D
+  _1947_/D
+  _1948_/D
+  _1949_/D
+  _1950_/D
+  _1951_/D
+  _1952_/D
+  _1953_/D
+  _1954_/D
+  _1955_/D
+  _1956_/D
+  _1957_/D
+  _1958_/D
+  _1959_/D
+  _1960_/D
+  _1961_/D
+  _1962_/D
+  _1963_/D
+  _1964_/D
+  _1965_/D
+  _1966_/D
+  _1967_/D
+  _1968_/D
+  _1969_/D
+  _1970_/D
+  _1971_/D
+  _1972_/D
+  _1973_/D
+  _1974_/D
+  _1975_/D
+  _1976_/D
+  _1977_/D
+  _1978_/D
+  _1979_/D
+  _1980_/D
+  _1981_/D
+  _1982_/D
+  _1983_/D
+  _1984_/D
+  _1985_/D
+  _1986_/D
+  _1987_/D
+  _1988_/D
+  _1989_/D
+  _1990_/D
+  _1991_/D
+  _1992_/D
+  _1993_/D
+  _1994_/D
+  _1995_/D
+  _1996_/D
+  _1997_/D
+  _1998_/D
+  _1999_/D
+  _2000_/D
+  _2001_/D
+  _2002_/D
+  _2003_/D
+  _2004_/D
+  _2005_/D
+  _2006_/D
+  _2007_/D
+  _2008_/D
+  _2009_/D
+  _2010_/D
+  sram_macro0/addr0[0]
+  sram_macro0/addr0[1]
+  sram_macro0/addr0[2]
+  sram_macro0/addr0[3]
+  sram_macro0/addr0[4]
+  sram_macro0/csb0
+  sram_macro0/din0[0]
+  sram_macro0/din0[1]
+  sram_macro0/din0[2]
+  sram_macro0/din0[3]
+  sram_macro0/din0[4]
+  sram_macro0/din0[5]
+  sram_macro0/din0[6]
+  sram_macro0/din0[7]
+  sram_macro0/web0
+  sram_macro1/addr0[0]
+  sram_macro1/addr0[1]
+  sram_macro1/addr0[2]
+  sram_macro1/addr0[3]
+  sram_macro1/addr0[4]
+  sram_macro1/csb0
+  sram_macro1/din0[0]
+  sram_macro1/din0[1]
+  sram_macro1/din0[2]
+  sram_macro1/din0[3]
+  sram_macro1/din0[4]
+  sram_macro1/din0[5]
+  sram_macro1/din0[6]
+  sram_macro1/din0[7]
+  sram_macro1/web0
+  sram_macro2/addr0[0]
+  sram_macro2/addr0[1]
+  sram_macro2/addr0[2]
+  sram_macro2/addr0[3]
+  sram_macro2/addr0[4]
+  sram_macro2/csb0
+  sram_macro2/din0[0]
+  sram_macro2/din0[1]
+  sram_macro2/din0[2]
+  sram_macro2/din0[3]
+  sram_macro2/din0[4]
+  sram_macro2/din0[5]
+  sram_macro2/din0[6]
+  sram_macro2/din0[7]
+  sram_macro2/web0
+  sram_macro3/addr0[0]
+  sram_macro3/addr0[1]
+  sram_macro3/addr0[2]
+  sram_macro3/addr0[3]
+  sram_macro3/addr0[4]
+  sram_macro3/csb0
+  sram_macro3/din0[0]
+  sram_macro3/din0[1]
+  sram_macro3/din0[2]
+  sram_macro3/din0[3]
+  sram_macro3/din0[4]
+  sram_macro3/din0[5]
+  sram_macro3/din0[6]
+  sram_macro3/din0[7]
+  sram_macro3/web0
+  sram_macro4/addr0[0]
+  sram_macro4/addr0[1]
+  sram_macro4/addr0[2]
+  sram_macro4/addr0[3]
+  sram_macro4/addr0[4]
+  sram_macro4/csb0
+  sram_macro4/din0[0]
+  sram_macro4/din0[1]
+  sram_macro4/din0[2]
+  sram_macro4/din0[3]
+  sram_macro4/din0[4]
+  sram_macro4/din0[5]
+  sram_macro4/din0[6]
+  sram_macro4/din0[7]
+  sram_macro4/web0
+  sram_macro5/addr0[0]
+  sram_macro5/addr0[1]
+  sram_macro5/addr0[2]
+  sram_macro5/addr0[3]
+  sram_macro5/addr0[4]
+  sram_macro5/csb0
+  sram_macro5/din0[0]
+  sram_macro5/din0[1]
+  sram_macro5/din0[2]
+  sram_macro5/din0[3]
+  sram_macro5/din0[4]
+  sram_macro5/din0[5]
+  sram_macro5/din0[6]
+  sram_macro5/din0[7]
+  sram_macro5/web0
+  sram_macro6/addr0[0]
+  sram_macro6/addr0[1]
+  sram_macro6/addr0[2]
+  sram_macro6/addr0[3]
+  sram_macro6/addr0[4]
+  sram_macro6/csb0
+  sram_macro6/din0[0]
+  sram_macro6/din0[1]
+  sram_macro6/din0[2]
+  sram_macro6/din0[3]
+  sram_macro6/din0[4]
+  sram_macro6/din0[5]
+  sram_macro6/din0[6]
+  sram_macro6/din0[7]
+  sram_macro6/web0
+  sram_macro7/addr0[0]
+  sram_macro7/addr0[1]
+  sram_macro7/addr0[2]
+  sram_macro7/addr0[3]
+  sram_macro7/addr0[4]
+  sram_macro7/csb0
+  sram_macro7/din0[0]
+  sram_macro7/din0[1]
+  sram_macro7/din0[2]
+  sram_macro7/din0[3]
+  sram_macro7/din0[4]
+  sram_macro7/din0[5]
+  sram_macro7/din0[6]
+  sram_macro7/din0[7]
+  sram_macro7/web0

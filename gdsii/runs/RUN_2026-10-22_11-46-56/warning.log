@@ -1,0 +1,30 @@
+26 Lint warnings found.
+'PNR_SDC_FILE' is not defined. Using generic fallback SDC for OpenROAD PnR steps.
+'SIGNOFF_SDC_FILE' is not defined. Using generic fallback SDC for OpenROAD PnR steps.
+Netlists found for macro sky130_sram_1kbyte_1rw1r_8x1024_8, but no parasitics extraction found at corner nom_tt_025C_1v80. The netlist cannot be used for timing on this module.
+Netlists found for macro sky130_sram_1kbyte_1rw1r_8x1024_8, but no parasitics extraction found at corner nom_tt_025C_1v80. The netlist cannot be used for timing on this module.
+Cell 'sky130_sram_1kbyte_1rw1r_8x1024_8' has (34) input pin(s) without antenna gate information. They might not be connected to a gate.
+Cell 'sky130_sram_1kbyte_1rw1r_8x1024_8' has (16) output pin(s) without antenna diffusion information. They might not be driven.
+[PDN-0110] No via inserted between met4 and met5 at (31.3600, 31.3600) - (33.1000, 31.6300) on VGND
+[PDN-0110] No via inserted between met4 and met5 at (482.2000, 31.3600) - (483.9400, 31.6300) on VGND
+[PDN-0110] No via inserted between met4 and met5 at (546.6600, 31.3600) - (548.4000, 31.6300) on VGND
+[PDN-0110] No via inserted between met4 and met5 at (997.5000, 31.3600) - (999.2400, 31.6300) on VGND
+[PDN-0110] No via inserted between met4 and met5 at (1061.9600, 31.3600) - (1063.7000, 31.6300) on VGND
+[PDN-0110] No via inserted between met4 and met5 at (1512.8000, 31.3600) - (1514.5400, 31.6300) on VGND
+[PDN-0110] No via inserted between met4 and met5 at (1577.2600, 31.3600) - (1579.0000, 31.6300) on VGND
+[PDN-0110] No via inserted between met4 and met5 at (2028.1000, 31.3600) - (2029.8400, 31.6300) on VGND
+[RSZ-0020] found 2 floating nets.
+[GRT-0243] Unable to repair antennas on net with diodes.
+[DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer mcon
+[DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer mcon
+[DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via
+[DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via
+[DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via2
+[DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via2
+[DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via3
+[DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via3
+[DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via4
+[DRT-0349] LEF58_ENCLOSURE with no CUTCLASS is not supported. Skipping for layer via4
+Threshold for Threshold-surpassing long wires is not set. The checker will be skipped.
+Netlists found for macro sky130_sram_1kbyte_1rw1r_8x1024_8, but no parasitics extraction found at corner nom_tt_025C_1v80. The netlist cannot be used for timing on this module.
+'VSRC_LOC_FILES' was not given a value, which may make the results of IR drop analysis inaccurate. If you are not integrating a top-level chip for manufacture, you may ignore this warning, otherwise, see the documentation for 'VSRC_LOC_FILES'.

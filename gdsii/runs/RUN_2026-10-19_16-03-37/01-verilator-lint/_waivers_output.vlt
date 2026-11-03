@@ -1,0 +1,63 @@
+// DESCRIPTION: Verilator output: Waivers generated with --waiver-output
+
+`verilator_config
+
+// Below are suggested waivers. You have three options:
+//   1. Fix the reason for the linter warning in the Verilog sources
+//   2. Keep the waiver permanently if you are sure it is okay
+//   3. Keep the waiver temporarily to suppress the output
+
+// lint_off -rule PINCONNECTEMPTY -file "*processor.sv" -match "Instance pin connected by name with empty reference: 'dout1'*"
+
+// lint_off -rule PINMISSING -file "*processor.sv" -match "Instance has missing pin: 'vccd1'*"
+
+// lint_off -rule PINMISSING -file "*processor.sv" -match "Instance has missing pin: 'vssd1'*"
+
+// lint_off -rule PINCONNECTEMPTY -file "*processor.sv" -match "Instance pin connected by name with empty reference: 'dout1'*"
+
+// lint_off -rule PINMISSING -file "*processor.sv" -match "Instance has missing pin: 'vccd1'*"
+
+// lint_off -rule PINMISSING -file "*processor.sv" -match "Instance has missing pin: 'vssd1'*"
+
+// lint_off -rule PINCONNECTEMPTY -file "*processor.sv" -match "Instance pin connected by name with empty reference: 'dout1'*"
+
+// lint_off -rule PINMISSING -file "*processor.sv" -match "Instance has missing pin: 'vccd1'*"
+
+// lint_off -rule PINMISSING -file "*processor.sv" -match "Instance has missing pin: 'vssd1'*"
+
+// lint_off -rule PINCONNECTEMPTY -file "*processor.sv" -match "Instance pin connected by name with empty reference: 'dout1'*"
+
+// lint_off -rule PINMISSING -file "*processor.sv" -match "Instance has missing pin: 'vccd1'*"
+
+// lint_off -rule PINMISSING -file "*processor.sv" -match "Instance has missing pin: 'vssd1'*"
+
+// lint_off -rule PINCONNECTEMPTY -file "*processor.sv" -match "Instance pin connected by name with empty reference: 'dout1'*"
+
+// lint_off -rule PINMISSING -file "*processor.sv" -match "Instance has missing pin: 'vccd1'*"
+
+// lint_off -rule PINMISSING -file "*processor.sv" -match "Instance has missing pin: 'vssd1'*"
+
+// lint_off -rule PINCONNECTEMPTY -file "*processor.sv" -match "Instance pin connected by name with empty reference: 'dout1'*"
+
+// lint_off -rule PINMISSING -file "*processor.sv" -match "Instance has missing pin: 'vccd1'*"
+
+// lint_off -rule PINMISSING -file "*processor.sv" -match "Instance has missing pin: 'vssd1'*"
+
+// lint_off -rule PINCONNECTEMPTY -file "*processor.sv" -match "Instance pin connected by name with empty reference: 'dout1'*"
+
+// lint_off -rule PINMISSING -file "*processor.sv" -match "Instance has missing pin: 'vccd1'*"
+
+// lint_off -rule PINMISSING -file "*processor.sv" -match "Instance has missing pin: 'vssd1'*"
+
+// lint_off -rule PINCONNECTEMPTY -file "*processor.sv" -match "Instance pin connected by name with empty reference: 'dout1'*"
+
+// lint_off -rule PINMISSING -file "*processor.sv" -match "Instance has missing pin: 'vccd1'*"
+
+// lint_off -rule PINMISSING -file "*processor.sv" -match "Instance has missing pin: 'vssd1'*"
+
+// lint_off -rule IMPORTSTAR -file "*processor.sv" -match "'import::*' in $unit scope may pollute global namespace*"
+
+// lint_off -rule IMPORTSTAR -file "*processor.sv" -match "'import::*' in $unit scope may pollute global namespace*"
+
+// lint_off -rule UNUSEDSIGNAL -file "*processor.sv" -match "Bits of signal are not used: 'ir_out'[63:8]*"
+

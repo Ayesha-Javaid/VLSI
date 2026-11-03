@@ -1,0 +1,7 @@
+`verilator_config
+lint_off -rule DECLFILENAME
+lint_off -rule EOFNEWLINE
+lint_off -rule UNDRIVEN -file "/home/ayeshatalha/librelane/mydesign/lab9/runs/RUN_2026-10-22_11-46-56/tmp/b6b7d0b6ecde4bcabd585c6e83aa0b41.bb.v"
+lint_off -rule UNUSEDSIGNAL -file "/home/ayeshatalha/librelane/mydesign/lab9/runs/RUN_2026-10-22_11-46-56/tmp/b6b7d0b6ecde4bcabd585c6e83aa0b41.bb.v"
+lint_off -rule UNDRIVEN -file "/home/ayeshatalha/librelane/mydesign/lab9/runs/RUN_2026-10-22_11-46-56/tmp/86401807d6464334812908cfabbba49e.bb.v"
+lint_off -rule UNUSEDSIGNAL -file "/home/ayeshatalha/librelane/mydesign/lab9/runs/RUN_2026-10-22_11-46-56/tmp/86401807d6464334812908cfabbba49e.bb.v"

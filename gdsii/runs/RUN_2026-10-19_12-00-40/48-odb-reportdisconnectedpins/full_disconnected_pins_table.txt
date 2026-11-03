@@ -1,0 +1,331 @@
+┏━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━┓
+┃ Macro/Instance ┃ Power Pins        ┃ Disconnected ┃ Signal Pins           ┃ Disconnected         ┃
+┡━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━┩
+│ sram_macro0    │ sram_macro0/vccd1 │              │ sram_macro0/din0[0]   │ sram_macro0/dout1[0] │
+│                │ sram_macro0/vssd1 │              │ sram_macro0/din0[1]   │ sram_macro0/dout1[1] │
+│                │                   │              │ sram_macro0/din0[2]   │ sram_macro0/dout1[2] │
+│                │                   │              │ sram_macro0/din0[3]   │ sram_macro0/dout1[3] │
+│                │                   │              │ sram_macro0/din0[4]   │ sram_macro0/dout1[4] │
+│                │                   │              │ sram_macro0/din0[5]   │ sram_macro0/dout1[5] │
+│                │                   │              │ sram_macro0/din0[6]   │ sram_macro0/dout1[6] │
+│                │                   │              │ sram_macro0/din0[7]   │ sram_macro0/dout1[7] │
+│                │                   │              │ sram_macro0/addr0[0]  │                      │
+│                │                   │              │ sram_macro0/addr0[1]  │                      │
+│                │                   │              │ sram_macro0/addr0[2]  │                      │
+│                │                   │              │ sram_macro0/addr0[3]  │                      │
+│                │                   │              │ sram_macro0/addr0[4]  │                      │
+│                │                   │              │ sram_macro0/addr0[5]  │                      │
+│                │                   │              │ sram_macro0/addr0[6]  │                      │
+│                │                   │              │ sram_macro0/addr0[7]  │                      │
+│                │                   │              │ sram_macro0/addr0[8]  │                      │
+│                │                   │              │ sram_macro0/addr0[9]  │                      │
+│                │                   │              │ sram_macro0/addr1[0]  │                      │
+│                │                   │              │ sram_macro0/addr1[1]  │                      │
+│                │                   │              │ sram_macro0/addr1[2]  │                      │
+│                │                   │              │ sram_macro0/addr1[3]  │                      │
+│                │                   │              │ sram_macro0/addr1[4]  │                      │
+│                │                   │              │ sram_macro0/addr1[5]  │                      │
+│                │                   │              │ sram_macro0/addr1[6]  │                      │
+│                │                   │              │ sram_macro0/addr1[7]  │                      │
+│                │                   │              │ sram_macro0/addr1[8]  │                      │
+│                │                   │              │ sram_macro0/addr1[9]  │                      │
+│                │                   │              │ sram_macro0/csb0      │                      │
+│                │                   │              │ sram_macro0/csb1      │                      │
+│                │                   │              │ sram_macro0/web0      │                      │
+│                │                   │              │ sram_macro0/wmask0[0] │                      │
+│                │                   │              │ sram_macro0/dout0[0]  │                      │
+│                │                   │              │ sram_macro0/dout0[1]  │                      │
+│                │                   │              │ sram_macro0/dout0[2]  │                      │
+│                │                   │              │ sram_macro0/dout0[3]  │                      │
+│                │                   │              │ sram_macro0/dout0[4]  │                      │
+│                │                   │              │ sram_macro0/dout0[5]  │                      │
+│                │                   │              │ sram_macro0/dout0[6]  │                      │
+│                │                   │              │ sram_macro0/dout0[7]  │                      │
+├────────────────┼───────────────────┼──────────────┼───────────────────────┼──────────────────────┤
+│ sram_macro1    │ sram_macro1/vccd1 │              │ sram_macro1/din0[0]   │ sram_macro1/dout1[0] │
+│                │ sram_macro1/vssd1 │              │ sram_macro1/din0[1]   │ sram_macro1/dout1[1] │
+│                │                   │              │ sram_macro1/din0[2]   │ sram_macro1/dout1[2] │
+│                │                   │              │ sram_macro1/din0[3]   │ sram_macro1/dout1[3] │
+│                │                   │              │ sram_macro1/din0[4]   │ sram_macro1/dout1[4] │
+│                │                   │              │ sram_macro1/din0[5]   │ sram_macro1/dout1[5] │
+│                │                   │              │ sram_macro1/din0[6]   │ sram_macro1/dout1[6] │
+│                │                   │              │ sram_macro1/din0[7]   │ sram_macro1/dout1[7] │
+│                │                   │              │ sram_macro1/addr0[0]  │                      │
+│                │                   │              │ sram_macro1/addr0[1]  │                      │
+│                │                   │              │ sram_macro1/addr0[2]  │                      │
+│                │                   │              │ sram_macro1/addr0[3]  │                      │
+│                │                   │              │ sram_macro1/addr0[4]  │                      │
+│                │                   │              │ sram_macro1/addr0[5]  │                      │
+│                │                   │              │ sram_macro1/addr0[6]  │                      │
+│                │                   │              │ sram_macro1/addr0[7]  │                      │
+│                │                   │              │ sram_macro1/addr0[8]  │                      │
+│                │                   │              │ sram_macro1/addr0[9]  │                      │
+│                │                   │              │ sram_macro1/addr1[0]  │                      │
+│                │                   │              │ sram_macro1/addr1[1]  │                      │
+│                │                   │              │ sram_macro1/addr1[2]  │                      │
+│                │                   │              │ sram_macro1/addr1[3]  │                      │
+│                │                   │              │ sram_macro1/addr1[4]  │                      │
+│                │                   │              │ sram_macro1/addr1[5]  │                      │
+│                │                   │              │ sram_macro1/addr1[6]  │                      │
+│                │                   │              │ sram_macro1/addr1[7]  │                      │
+│                │                   │              │ sram_macro1/addr1[8]  │                      │
+│                │                   │              │ sram_macro1/addr1[9]  │                      │
+│                │                   │              │ sram_macro1/csb0      │                      │
+│                │                   │              │ sram_macro1/csb1      │                      │
+│                │                   │              │ sram_macro1/web0      │                      │
+│                │                   │              │ sram_macro1/wmask0[0] │                      │
+│                │                   │              │ sram_macro1/dout0[0]  │                      │
+│                │                   │              │ sram_macro1/dout0[1]  │                      │
+│                │                   │              │ sram_macro1/dout0[2]  │                      │
+│                │                   │              │ sram_macro1/dout0[3]  │                      │
+│                │                   │              │ sram_macro1/dout0[4]  │                      │
+│                │                   │              │ sram_macro1/dout0[5]  │                      │
+│                │                   │              │ sram_macro1/dout0[6]  │                      │
+│                │                   │              │ sram_macro1/dout0[7]  │                      │
+├────────────────┼───────────────────┼──────────────┼───────────────────────┼──────────────────────┤
+│ sram_macro2    │ sram_macro2/vccd1 │              │ sram_macro2/din0[0]   │ sram_macro2/dout1[0] │
+│                │ sram_macro2/vssd1 │              │ sram_macro2/din0[1]   │ sram_macro2/dout1[1] │
+│                │                   │              │ sram_macro2/din0[2]   │ sram_macro2/dout1[2] │
+│                │                   │              │ sram_macro2/din0[3]   │ sram_macro2/dout1[3] │
+│                │                   │              │ sram_macro2/din0[4]   │ sram_macro2/dout1[4] │
+│                │                   │              │ sram_macro2/din0[5]   │ sram_macro2/dout1[5] │
+│                │                   │              │ sram_macro2/din0[6]   │ sram_macro2/dout1[6] │
+│                │                   │              │ sram_macro2/din0[7]   │ sram_macro2/dout1[7] │
+│                │                   │              │ sram_macro2/addr0[0]  │                      │
+│                │                   │              │ sram_macro2/addr0[1]  │                      │
+│                │                   │              │ sram_macro2/addr0[2]  │                      │
+│                │                   │              │ sram_macro2/addr0[3]  │                      │
+│                │                   │              │ sram_macro2/addr0[4]  │                      │
+│                │                   │              │ sram_macro2/addr0[5]  │                      │
+│                │                   │              │ sram_macro2/addr0[6]  │                      │
+│                │                   │              │ sram_macro2/addr0[7]  │                      │
+│                │                   │              │ sram_macro2/addr0[8]  │                      │
+│                │                   │              │ sram_macro2/addr0[9]  │                      │
+│                │                   │              │ sram_macro2/addr1[0]  │                      │
+│                │                   │              │ sram_macro2/addr1[1]  │                      │
+│                │                   │              │ sram_macro2/addr1[2]  │                      │
+│                │                   │              │ sram_macro2/addr1[3]  │                      │
+│                │                   │              │ sram_macro2/addr1[4]  │                      │
+│                │                   │              │ sram_macro2/addr1[5]  │                      │
+│                │                   │              │ sram_macro2/addr1[6]  │                      │
+│                │                   │              │ sram_macro2/addr1[7]  │                      │
+│                │                   │              │ sram_macro2/addr1[8]  │                      │
+│                │                   │              │ sram_macro2/addr1[9]  │                      │
+│                │                   │              │ sram_macro2/csb0      │                      │
+│                │                   │              │ sram_macro2/csb1      │                      │
+│                │                   │              │ sram_macro2/web0      │                      │
+│                │                   │              │ sram_macro2/wmask0[0] │                      │
+│                │                   │              │ sram_macro2/dout0[0]  │                      │
+│                │                   │              │ sram_macro2/dout0[1]  │                      │
+│                │                   │              │ sram_macro2/dout0[2]  │                      │
+│                │                   │              │ sram_macro2/dout0[3]  │                      │
+│                │                   │              │ sram_macro2/dout0[4]  │                      │
+│                │                   │              │ sram_macro2/dout0[5]  │                      │
+│                │                   │              │ sram_macro2/dout0[6]  │                      │
+│                │                   │              │ sram_macro2/dout0[7]  │                      │
+├────────────────┼───────────────────┼──────────────┼───────────────────────┼──────────────────────┤
+│ sram_macro3    │ sram_macro3/vccd1 │              │ sram_macro3/din0[0]   │ sram_macro3/dout1[0] │
+│                │ sram_macro3/vssd1 │              │ sram_macro3/din0[1]   │ sram_macro3/dout1[1] │
+│                │                   │              │ sram_macro3/din0[2]   │ sram_macro3/dout1[2] │
+│                │                   │              │ sram_macro3/din0[3]   │ sram_macro3/dout1[3] │
+│                │                   │              │ sram_macro3/din0[4]   │ sram_macro3/dout1[4] │
+│                │                   │              │ sram_macro3/din0[5]   │ sram_macro3/dout1[5] │
+│                │                   │              │ sram_macro3/din0[6]   │ sram_macro3/dout1[6] │
+│                │                   │              │ sram_macro3/din0[7]   │ sram_macro3/dout1[7] │
+│                │                   │              │ sram_macro3/addr0[0]  │                      │
+│                │                   │              │ sram_macro3/addr0[1]  │                      │
+│                │                   │              │ sram_macro3/addr0[2]  │                      │
+│                │                   │              │ sram_macro3/addr0[3]  │                      │
+│                │                   │              │ sram_macro3/addr0[4]  │                      │
+│                │                   │              │ sram_macro3/addr0[5]  │                      │
+│                │                   │              │ sram_macro3/addr0[6]  │                      │
+│                │                   │              │ sram_macro3/addr0[7]  │                      │
+│                │                   │              │ sram_macro3/addr0[8]  │                      │
+│                │                   │              │ sram_macro3/addr0[9]  │                      │
+│                │                   │              │ sram_macro3/addr1[0]  │                      │
+│                │                   │              │ sram_macro3/addr1[1]  │                      │
+│                │                   │              │ sram_macro3/addr1[2]  │                      │
+│                │                   │              │ sram_macro3/addr1[3]  │                      │
+│                │                   │              │ sram_macro3/addr1[4]  │                      │
+│                │                   │              │ sram_macro3/addr1[5]  │                      │
+│                │                   │              │ sram_macro3/addr1[6]  │                      │
+│                │                   │              │ sram_macro3/addr1[7]  │                      │
+│                │                   │              │ sram_macro3/addr1[8]  │                      │
+│                │                   │              │ sram_macro3/addr1[9]  │                      │
+│                │                   │              │ sram_macro3/csb0      │                      │
+│                │                   │              │ sram_macro3/csb1      │                      │
+│                │                   │              │ sram_macro3/web0      │                      │
+│                │                   │              │ sram_macro3/wmask0[0] │                      │
+│                │                   │              │ sram_macro3/dout0[0]  │                      │
+│                │                   │              │ sram_macro3/dout0[1]  │                      │
+│                │                   │              │ sram_macro3/dout0[2]  │                      │
+│                │                   │              │ sram_macro3/dout0[3]  │                      │
+│                │                   │              │ sram_macro3/dout0[4]  │                      │
+│                │                   │              │ sram_macro3/dout0[5]  │                      │
+│                │                   │              │ sram_macro3/dout0[6]  │                      │
+│                │                   │              │ sram_macro3/dout0[7]  │                      │
+├────────────────┼───────────────────┼──────────────┼───────────────────────┼──────────────────────┤
+│ sram_macro4    │ sram_macro4/vccd1 │              │ sram_macro4/din0[0]   │ sram_macro4/dout1[0] │
+│                │ sram_macro4/vssd1 │              │ sram_macro4/din0[1]   │ sram_macro4/dout1[1] │
+│                │                   │              │ sram_macro4/din0[2]   │ sram_macro4/dout1[2] │
+│                │                   │              │ sram_macro4/din0[3]   │ sram_macro4/dout1[3] │
+│                │                   │              │ sram_macro4/din0[4]   │ sram_macro4/dout1[4] │
+│                │                   │              │ sram_macro4/din0[5]   │ sram_macro4/dout1[5] │
+│                │                   │              │ sram_macro4/din0[6]   │ sram_macro4/dout1[6] │
+│                │                   │              │ sram_macro4/din0[7]   │ sram_macro4/dout1[7] │
+│                │                   │              │ sram_macro4/addr0[0]  │                      │
+│                │                   │              │ sram_macro4/addr0[1]  │                      │
+│                │                   │              │ sram_macro4/addr0[2]  │                      │
+│                │                   │              │ sram_macro4/addr0[3]  │                      │
+│                │                   │              │ sram_macro4/addr0[4]  │                      │
+│                │                   │              │ sram_macro4/addr0[5]  │                      │
+│                │                   │              │ sram_macro4/addr0[6]  │                      │
+│                │                   │              │ sram_macro4/addr0[7]  │                      │
+│                │                   │              │ sram_macro4/addr0[8]  │                      │
+│                │                   │              │ sram_macro4/addr0[9]  │                      │
+│                │                   │              │ sram_macro4/addr1[0]  │                      │
+│                │                   │              │ sram_macro4/addr1[1]  │                      │
+│                │                   │              │ sram_macro4/addr1[2]  │                      │
+│                │                   │              │ sram_macro4/addr1[3]  │                      │
+│                │                   │              │ sram_macro4/addr1[4]  │                      │
+│                │                   │              │ sram_macro4/addr1[5]  │                      │
+│                │                   │              │ sram_macro4/addr1[6]  │                      │
+│                │                   │              │ sram_macro4/addr1[7]  │                      │
+│                │                   │              │ sram_macro4/addr1[8]  │                      │
+│                │                   │              │ sram_macro4/addr1[9]  │                      │
+│                │                   │              │ sram_macro4/csb0      │                      │
+│                │                   │              │ sram_macro4/csb1      │                      │
+│                │                   │              │ sram_macro4/web0      │                      │
+│                │                   │              │ sram_macro4/wmask0[0] │                      │
+│                │                   │              │ sram_macro4/dout0[0]  │                      │
+│                │                   │              │ sram_macro4/dout0[1]  │                      │
+│                │                   │              │ sram_macro4/dout0[2]  │                      │
+│                │                   │              │ sram_macro4/dout0[3]  │                      │
+│                │                   │              │ sram_macro4/dout0[4]  │                      │
+│                │                   │              │ sram_macro4/dout0[5]  │                      │
+│                │                   │              │ sram_macro4/dout0[6]  │                      │
+│                │                   │              │ sram_macro4/dout0[7]  │                      │
+├────────────────┼───────────────────┼──────────────┼───────────────────────┼──────────────────────┤
+│ sram_macro5    │ sram_macro5/vccd1 │              │ sram_macro5/din0[0]   │ sram_macro5/dout1[0] │
+│                │ sram_macro5/vssd1 │              │ sram_macro5/din0[1]   │ sram_macro5/dout1[1] │
+│                │                   │              │ sram_macro5/din0[2]   │ sram_macro5/dout1[2] │
+│                │                   │              │ sram_macro5/din0[3]   │ sram_macro5/dout1[3] │
+│                │                   │              │ sram_macro5/din0[4]   │ sram_macro5/dout1[4] │
+│                │                   │              │ sram_macro5/din0[5]   │ sram_macro5/dout1[5] │
+│                │                   │              │ sram_macro5/din0[6]   │ sram_macro5/dout1[6] │
+│                │                   │              │ sram_macro5/din0[7]   │ sram_macro5/dout1[7] │
+│                │                   │              │ sram_macro5/addr0[0]  │                      │
+│                │                   │              │ sram_macro5/addr0[1]  │                      │
+│                │                   │              │ sram_macro5/addr0[2]  │                      │
+│                │                   │              │ sram_macro5/addr0[3]  │                      │
+│                │                   │              │ sram_macro5/addr0[4]  │                      │
+│                │                   │              │ sram_macro5/addr0[5]  │                      │
+│                │                   │              │ sram_macro5/addr0[6]  │                      │
+│                │                   │              │ sram_macro5/addr0[7]  │                      │
+│                │                   │              │ sram_macro5/addr0[8]  │                      │
+│                │                   │              │ sram_macro5/addr0[9]  │                      │
+│                │                   │              │ sram_macro5/addr1[0]  │                      │
+│                │                   │              │ sram_macro5/addr1[1]  │                      │
+│                │                   │              │ sram_macro5/addr1[2]  │                      │
+│                │                   │              │ sram_macro5/addr1[3]  │                      │
+│                │                   │              │ sram_macro5/addr1[4]  │                      │
+│                │                   │              │ sram_macro5/addr1[5]  │                      │
+│                │                   │              │ sram_macro5/addr1[6]  │                      │
+│                │                   │              │ sram_macro5/addr1[7]  │                      │
+│                │                   │              │ sram_macro5/addr1[8]  │                      │
+│                │                   │              │ sram_macro5/addr1[9]  │                      │
+│                │                   │              │ sram_macro5/csb0      │                      │
+│                │                   │              │ sram_macro5/csb1      │                      │
+│                │                   │              │ sram_macro5/web0      │                      │
+│                │                   │              │ sram_macro5/wmask0[0] │                      │
+│                │                   │              │ sram_macro5/dout0[0]  │                      │
+│                │                   │              │ sram_macro5/dout0[1]  │                      │
+│                │                   │              │ sram_macro5/dout0[2]  │                      │
+│                │                   │              │ sram_macro5/dout0[3]  │                      │
+│                │                   │              │ sram_macro5/dout0[4]  │                      │
+│                │                   │              │ sram_macro5/dout0[5]  │                      │
+│                │                   │              │ sram_macro5/dout0[6]  │                      │
+│                │                   │              │ sram_macro5/dout0[7]  │                      │
+├────────────────┼───────────────────┼──────────────┼───────────────────────┼──────────────────────┤
+│ sram_macro6    │ sram_macro6/vccd1 │              │ sram_macro6/din0[0]   │ sram_macro6/dout1[0] │
+│                │ sram_macro6/vssd1 │              │ sram_macro6/din0[1]   │ sram_macro6/dout1[1] │
+│                │                   │              │ sram_macro6/din0[2]   │ sram_macro6/dout1[2] │
+│                │                   │              │ sram_macro6/din0[3]   │ sram_macro6/dout1[3] │
+│                │                   │              │ sram_macro6/din0[4]   │ sram_macro6/dout1[4] │
+│                │                   │              │ sram_macro6/din0[5]   │ sram_macro6/dout1[5] │
+│                │                   │              │ sram_macro6/din0[6]   │ sram_macro6/dout1[6] │
+│                │                   │              │ sram_macro6/din0[7]   │ sram_macro6/dout1[7] │
+│                │                   │              │ sram_macro6/addr0[0]  │                      │
+│                │                   │              │ sram_macro6/addr0[1]  │                      │
+│                │                   │              │ sram_macro6/addr0[2]  │                      │
+│                │                   │              │ sram_macro6/addr0[3]  │                      │
+│                │                   │              │ sram_macro6/addr0[4]  │                      │
+│                │                   │              │ sram_macro6/addr0[5]  │                      │
+│                │                   │              │ sram_macro6/addr0[6]  │                      │
+│                │                   │              │ sram_macro6/addr0[7]  │                      │
+│                │                   │              │ sram_macro6/addr0[8]  │                      │
+│                │                   │              │ sram_macro6/addr0[9]  │                      │
+│                │                   │              │ sram_macro6/addr1[0]  │                      │
+│                │                   │              │ sram_macro6/addr1[1]  │                      │
+│                │                   │              │ sram_macro6/addr1[2]  │                      │
+│                │                   │              │ sram_macro6/addr1[3]  │                      │
+│                │                   │              │ sram_macro6/addr1[4]  │                      │
+│                │                   │              │ sram_macro6/addr1[5]  │                      │
+│                │                   │              │ sram_macro6/addr1[6]  │                      │
+│                │                   │              │ sram_macro6/addr1[7]  │                      │
+│                │                   │              │ sram_macro6/addr1[8]  │                      │
+│                │                   │              │ sram_macro6/addr1[9]  │                      │
+│                │                   │              │ sram_macro6/csb0      │                      │
+│                │                   │              │ sram_macro6/csb1      │                      │
+│                │                   │              │ sram_macro6/web0      │                      │
+│                │                   │              │ sram_macro6/wmask0[0] │                      │
+│                │                   │              │ sram_macro6/dout0[0]  │                      │
+│                │                   │              │ sram_macro6/dout0[1]  │                      │
+│                │                   │              │ sram_macro6/dout0[2]  │                      │
+│                │                   │              │ sram_macro6/dout0[3]  │                      │
+│                │                   │              │ sram_macro6/dout0[4]  │                      │
+│                │                   │              │ sram_macro6/dout0[5]  │                      │
+│                │                   │              │ sram_macro6/dout0[6]  │                      │
+│                │                   │              │ sram_macro6/dout0[7]  │                      │
+├────────────────┼───────────────────┼──────────────┼───────────────────────┼──────────────────────┤
+│ sram_macro7    │ sram_macro7/vccd1 │              │ sram_macro7/din0[0]   │ sram_macro7/dout1[0] │
+│                │ sram_macro7/vssd1 │              │ sram_macro7/din0[1]   │ sram_macro7/dout1[1] │
+│                │                   │              │ sram_macro7/din0[2]   │ sram_macro7/dout1[2] │
+│                │                   │              │ sram_macro7/din0[3]   │ sram_macro7/dout1[3] │
+│                │                   │              │ sram_macro7/din0[4]   │ sram_macro7/dout1[4] │
+│                │                   │              │ sram_macro7/din0[5]   │ sram_macro7/dout1[5] │
+│                │                   │              │ sram_macro7/din0[6]   │ sram_macro7/dout1[6] │
+│                │                   │              │ sram_macro7/din0[7]   │ sram_macro7/dout1[7] │
+│                │                   │              │ sram_macro7/addr0[0]  │                      │
+│                │                   │              │ sram_macro7/addr0[1]  │                      │
+│                │                   │              │ sram_macro7/addr0[2]  │                      │
+│                │                   │              │ sram_macro7/addr0[3]  │                      │
+│                │                   │              │ sram_macro7/addr0[4]  │                      │
+│                │                   │              │ sram_macro7/addr0[5]  │                      │
+│                │                   │              │ sram_macro7/addr0[6]  │                      │
+│                │                   │              │ sram_macro7/addr0[7]  │                      │
+│                │                   │              │ sram_macro7/addr0[8]  │                      │
+│                │                   │              │ sram_macro7/addr0[9]  │                      │
+│                │                   │              │ sram_macro7/addr1[0]  │                      │
+│                │                   │              │ sram_macro7/addr1[1]  │                      │
+│                │                   │              │ sram_macro7/addr1[2]  │                      │
+│                │                   │              │ sram_macro7/addr1[3]  │                      │
+│                │                   │              │ sram_macro7/addr1[4]  │                      │
+│                │                   │              │ sram_macro7/addr1[5]  │                      │
+│                │                   │              │ sram_macro7/addr1[6]  │                      │
+│                │                   │              │ sram_macro7/addr1[7]  │                      │
+│                │                   │              │ sram_macro7/addr1[8]  │                      │
+│                │                   │              │ sram_macro7/addr1[9]  │                      │
+│                │                   │              │ sram_macro7/csb0      │                      │
+│                │                   │              │ sram_macro7/csb1      │                      │
+│                │                   │              │ sram_macro7/web0      │                      │
+│                │                   │              │ sram_macro7/wmask0[0] │                      │
+│                │                   │              │ sram_macro7/dout0[0]  │                      │
+│                │                   │              │ sram_macro7/dout0[1]  │                      │
+│                │                   │              │ sram_macro7/dout0[2]  │                      │
+│                │                   │              │ sram_macro7/dout0[3]  │                      │
+│                │                   │              │ sram_macro7/dout0[4]  │                      │
+│                │                   │              │ sram_macro7/dout0[5]  │                      │
+│                │                   │              │ sram_macro7/dout0[6]  │                      │
+│                │                   │              │ sram_macro7/dout0[7]  │                      │
+└────────────────┴───────────────────┴──────────────┴───────────────────────┴──────────────────────┘

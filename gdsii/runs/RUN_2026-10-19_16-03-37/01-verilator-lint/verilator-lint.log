@@ -1,0 +1,138 @@
+%Warning-PINCONNECTEMPTY: processor.sv:305:6: Instance pin connected by name with empty reference: 'dout1'
+  305 |     .dout1()
+      |      ^~~~~
+                          ... For warning description see https://verilator.org/warn/PINCONNECTEMPTY?v=5.044
+                          ... Use "/* verilator lint_off PINCONNECTEMPTY */" and lint_on around source to disable this message.
+%Warning-PINMISSING: processor.sv:294:35: Instance has missing pin: 'vccd1'
+  294 | sky130_sram_1kbyte_1rw1r_8x1024_8 sram_macro0 (
+      |                                   ^~~~~~~~~~~
+                     /home/ayeshatalha/librelane/mydesign/lab9/runs/RUN_2026-10-19_16-03-37/tmp/77f8445cc6de401188d0990ae5411b39.bb.v:3:42: ... Location of port declaration
+    3 | module sky130_sram_1kbyte_1rw1r_8x1024_8(vccd1, vssd1, clk0, csb0, web0, wmask0, addr0, din0, dout0, clk1, csb1, addr1, dout1);
+      |                                          ^~~~~
+                     ... For warning description see https://verilator.org/warn/PINMISSING?v=5.044
+                     ... Use "/* verilator lint_off PINMISSING */" and lint_on around source to disable this message.
+%Warning-PINMISSING: processor.sv:294:35: Instance has missing pin: 'vssd1'
+  294 | sky130_sram_1kbyte_1rw1r_8x1024_8 sram_macro0 (
+      |                                   ^~~~~~~~~~~
+                     /home/ayeshatalha/librelane/mydesign/lab9/runs/RUN_2026-10-19_16-03-37/tmp/77f8445cc6de401188d0990ae5411b39.bb.v:3:49: ... Location of port declaration
+    3 | module sky130_sram_1kbyte_1rw1r_8x1024_8(vccd1, vssd1, clk0, csb0, web0, wmask0, addr0, din0, dout0, clk1, csb1, addr1, dout1);
+      |                                                 ^~~~~
+%Warning-PINCONNECTEMPTY: processor.sv:319:6: Instance pin connected by name with empty reference: 'dout1'
+  319 |     .dout1()
+      |      ^~~~~
+%Warning-PINMISSING: processor.sv:308:35: Instance has missing pin: 'vccd1'
+  308 | sky130_sram_1kbyte_1rw1r_8x1024_8 sram_macro1 (
+      |                                   ^~~~~~~~~~~
+                     /home/ayeshatalha/librelane/mydesign/lab9/runs/RUN_2026-10-19_16-03-37/tmp/77f8445cc6de401188d0990ae5411b39.bb.v:3:42: ... Location of port declaration
+    3 | module sky130_sram_1kbyte_1rw1r_8x1024_8(vccd1, vssd1, clk0, csb0, web0, wmask0, addr0, din0, dout0, clk1, csb1, addr1, dout1);
+      |                                          ^~~~~
+%Warning-PINMISSING: processor.sv:308:35: Instance has missing pin: 'vssd1'
+  308 | sky130_sram_1kbyte_1rw1r_8x1024_8 sram_macro1 (
+      |                                   ^~~~~~~~~~~
+                     /home/ayeshatalha/librelane/mydesign/lab9/runs/RUN_2026-10-19_16-03-37/tmp/77f8445cc6de401188d0990ae5411b39.bb.v:3:49: ... Location of port declaration
+    3 | module sky130_sram_1kbyte_1rw1r_8x1024_8(vccd1, vssd1, clk0, csb0, web0, wmask0, addr0, din0, dout0, clk1, csb1, addr1, dout1);
+      |                                                 ^~~~~
+%Warning-PINCONNECTEMPTY: processor.sv:333:6: Instance pin connected by name with empty reference: 'dout1'
+  333 |     .dout1()
+      |      ^~~~~
+%Warning-PINMISSING: processor.sv:322:35: Instance has missing pin: 'vccd1'
+  322 | sky130_sram_1kbyte_1rw1r_8x1024_8 sram_macro2 (
+      |                                   ^~~~~~~~~~~
+                     /home/ayeshatalha/librelane/mydesign/lab9/runs/RUN_2026-10-19_16-03-37/tmp/77f8445cc6de401188d0990ae5411b39.bb.v:3:42: ... Location of port declaration
+    3 | module sky130_sram_1kbyte_1rw1r_8x1024_8(vccd1, vssd1, clk0, csb0, web0, wmask0, addr0, din0, dout0, clk1, csb1, addr1, dout1);
+      |                                          ^~~~~
+%Warning-PINMISSING: processor.sv:322:35: Instance has missing pin: 'vssd1'
+  322 | sky130_sram_1kbyte_1rw1r_8x1024_8 sram_macro2 (
+      |                                   ^~~~~~~~~~~
+                     /home/ayeshatalha/librelane/mydesign/lab9/runs/RUN_2026-10-19_16-03-37/tmp/77f8445cc6de401188d0990ae5411b39.bb.v:3:49: ... Location of port declaration
+    3 | module sky130_sram_1kbyte_1rw1r_8x1024_8(vccd1, vssd1, clk0, csb0, web0, wmask0, addr0, din0, dout0, clk1, csb1, addr1, dout1);
+      |                                                 ^~~~~
+%Warning-PINCONNECTEMPTY: processor.sv:347:6: Instance pin connected by name with empty reference: 'dout1'
+  347 |     .dout1()
+      |      ^~~~~
+%Warning-PINMISSING: processor.sv:336:35: Instance has missing pin: 'vccd1'
+  336 | sky130_sram_1kbyte_1rw1r_8x1024_8 sram_macro3 (
+      |                                   ^~~~~~~~~~~
+                     /home/ayeshatalha/librelane/mydesign/lab9/runs/RUN_2026-10-19_16-03-37/tmp/77f8445cc6de401188d0990ae5411b39.bb.v:3:42: ... Location of port declaration
+    3 | module sky130_sram_1kbyte_1rw1r_8x1024_8(vccd1, vssd1, clk0, csb0, web0, wmask0, addr0, din0, dout0, clk1, csb1, addr1, dout1);
+      |                                          ^~~~~
+%Warning-PINMISSING: processor.sv:336:35: Instance has missing pin: 'vssd1'
+  336 | sky130_sram_1kbyte_1rw1r_8x1024_8 sram_macro3 (
+      |                                   ^~~~~~~~~~~
+                     /home/ayeshatalha/librelane/mydesign/lab9/runs/RUN_2026-10-19_16-03-37/tmp/77f8445cc6de401188d0990ae5411b39.bb.v:3:49: ... Location of port declaration
+    3 | module sky130_sram_1kbyte_1rw1r_8x1024_8(vccd1, vssd1, clk0, csb0, web0, wmask0, addr0, din0, dout0, clk1, csb1, addr1, dout1);
+      |                                                 ^~~~~
+%Warning-PINCONNECTEMPTY: processor.sv:361:6: Instance pin connected by name with empty reference: 'dout1'
+  361 |     .dout1()
+      |      ^~~~~
+%Warning-PINMISSING: processor.sv:350:35: Instance has missing pin: 'vccd1'
+  350 | sky130_sram_1kbyte_1rw1r_8x1024_8 sram_macro4 (
+      |                                   ^~~~~~~~~~~
+                     /home/ayeshatalha/librelane/mydesign/lab9/runs/RUN_2026-10-19_16-03-37/tmp/77f8445cc6de401188d0990ae5411b39.bb.v:3:42: ... Location of port declaration
+    3 | module sky130_sram_1kbyte_1rw1r_8x1024_8(vccd1, vssd1, clk0, csb0, web0, wmask0, addr0, din0, dout0, clk1, csb1, addr1, dout1);
+      |                                          ^~~~~
+%Warning-PINMISSING: processor.sv:350:35: Instance has missing pin: 'vssd1'
+  350 | sky130_sram_1kbyte_1rw1r_8x1024_8 sram_macro4 (
+      |                                   ^~~~~~~~~~~
+                     /home/ayeshatalha/librelane/mydesign/lab9/runs/RUN_2026-10-19_16-03-37/tmp/77f8445cc6de401188d0990ae5411b39.bb.v:3:49: ... Location of port declaration
+    3 | module sky130_sram_1kbyte_1rw1r_8x1024_8(vccd1, vssd1, clk0, csb0, web0, wmask0, addr0, din0, dout0, clk1, csb1, addr1, dout1);
+      |                                                 ^~~~~
+%Warning-PINCONNECTEMPTY: processor.sv:375:6: Instance pin connected by name with empty reference: 'dout1'
+  375 |     .dout1()
+      |      ^~~~~
+%Warning-PINMISSING: processor.sv:364:35: Instance has missing pin: 'vccd1'
+  364 | sky130_sram_1kbyte_1rw1r_8x1024_8 sram_macro5 (
+      |                                   ^~~~~~~~~~~
+                     /home/ayeshatalha/librelane/mydesign/lab9/runs/RUN_2026-10-19_16-03-37/tmp/77f8445cc6de401188d0990ae5411b39.bb.v:3:42: ... Location of port declaration
+    3 | module sky130_sram_1kbyte_1rw1r_8x1024_8(vccd1, vssd1, clk0, csb0, web0, wmask0, addr0, din0, dout0, clk1, csb1, addr1, dout1);
+      |                                          ^~~~~
+%Warning-PINMISSING: processor.sv:364:35: Instance has missing pin: 'vssd1'
+  364 | sky130_sram_1kbyte_1rw1r_8x1024_8 sram_macro5 (
+      |                                   ^~~~~~~~~~~
+                     /home/ayeshatalha/librelane/mydesign/lab9/runs/RUN_2026-10-19_16-03-37/tmp/77f8445cc6de401188d0990ae5411b39.bb.v:3:49: ... Location of port declaration
+    3 | module sky130_sram_1kbyte_1rw1r_8x1024_8(vccd1, vssd1, clk0, csb0, web0, wmask0, addr0, din0, dout0, clk1, csb1, addr1, dout1);
+      |                                                 ^~~~~
+%Warning-PINCONNECTEMPTY: processor.sv:389:6: Instance pin connected by name with empty reference: 'dout1'
+  389 |     .dout1()
+      |      ^~~~~
+%Warning-PINMISSING: processor.sv:378:35: Instance has missing pin: 'vccd1'
+  378 | sky130_sram_1kbyte_1rw1r_8x1024_8 sram_macro6 (
+      |                                   ^~~~~~~~~~~
+                     /home/ayeshatalha/librelane/mydesign/lab9/runs/RUN_2026-10-19_16-03-37/tmp/77f8445cc6de401188d0990ae5411b39.bb.v:3:42: ... Location of port declaration
+    3 | module sky130_sram_1kbyte_1rw1r_8x1024_8(vccd1, vssd1, clk0, csb0, web0, wmask0, addr0, din0, dout0, clk1, csb1, addr1, dout1);
+      |                                          ^~~~~
+%Warning-PINMISSING: processor.sv:378:35: Instance has missing pin: 'vssd1'
+  378 | sky130_sram_1kbyte_1rw1r_8x1024_8 sram_macro6 (
+      |                                   ^~~~~~~~~~~
+                     /home/ayeshatalha/librelane/mydesign/lab9/runs/RUN_2026-10-19_16-03-37/tmp/77f8445cc6de401188d0990ae5411b39.bb.v:3:49: ... Location of port declaration
+    3 | module sky130_sram_1kbyte_1rw1r_8x1024_8(vccd1, vssd1, clk0, csb0, web0, wmask0, addr0, din0, dout0, clk1, csb1, addr1, dout1);
+      |                                                 ^~~~~
+%Warning-PINCONNECTEMPTY: processor.sv:403:6: Instance pin connected by name with empty reference: 'dout1'
+  403 |     .dout1()
+      |      ^~~~~
+%Warning-PINMISSING: processor.sv:392:35: Instance has missing pin: 'vccd1'
+  392 | sky130_sram_1kbyte_1rw1r_8x1024_8 sram_macro7 (
+      |                                   ^~~~~~~~~~~
+                     /home/ayeshatalha/librelane/mydesign/lab9/runs/RUN_2026-10-19_16-03-37/tmp/77f8445cc6de401188d0990ae5411b39.bb.v:3:42: ... Location of port declaration
+    3 | module sky130_sram_1kbyte_1rw1r_8x1024_8(vccd1, vssd1, clk0, csb0, web0, wmask0, addr0, din0, dout0, clk1, csb1, addr1, dout1);
+      |                                          ^~~~~
+%Warning-PINMISSING: processor.sv:392:35: Instance has missing pin: 'vssd1'
+  392 | sky130_sram_1kbyte_1rw1r_8x1024_8 sram_macro7 (
+      |                                   ^~~~~~~~~~~
+                     /home/ayeshatalha/librelane/mydesign/lab9/runs/RUN_2026-10-19_16-03-37/tmp/77f8445cc6de401188d0990ae5411b39.bb.v:3:49: ... Location of port declaration
+    3 | module sky130_sram_1kbyte_1rw1r_8x1024_8(vccd1, vssd1, clk0, csb0, web0, wmask0, addr0, din0, dout0, clk1, csb1, addr1, dout1);
+      |                                                 ^~~~~
+%Warning-IMPORTSTAR: processor.sv:26:8: 'import::*' in $unit scope may pollute global namespace
+   26 | import typedefs::*;
+      |        ^~~~~~~~
+                     ... For warning description see https://verilator.org/warn/IMPORTSTAR?v=5.044
+                     ... Use "/* verilator lint_off IMPORTSTAR */" and lint_on around source to disable this message.
+%Warning-UNUSEDSIGNAL: processor.sv:228:47: Bits of signal are not used: 'ir_out'[63:8]
+                                          : ... note: In instance 'cpu'
+  228 |   logic [63:0]      data_out, alu_out, accum, ir_out;
+      |                                               ^~~~~~
+                       ... For warning description see https://verilator.org/warn/UNUSEDSIGNAL?v=5.044
+                       ... Use "/* verilator lint_off UNUSEDSIGNAL */" and lint_on around source to disable this message.
+- V e r i l a t i o n   R e p o r t: Verilator 5.044 2026-01-01 rev v5.040
+- Verilator: Built from 0.607 MB sources in 457 modules, into 0.019 MB in 4 C++ files needing 0.000 MB
+- Verilator: Walltime 0.099 s (elab=0.028, cvt=0.023, bld=0.000); cpu 0.094 s on 1 threads; alloced 28.457 MB
