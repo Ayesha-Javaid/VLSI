@@ -1,0 +1,897 @@
+OSS_CVC_7.00b-x86_64-rhel6x of 07/07/14 (Linux-elf).
+Copyright (c) 1991-2014 Tachyon Design Automation Corp.
+  All Rights reserved.  Licensed software subject to prohibitions and
+  restrictions.  See OSS CVC artistic license included with release.
+Today is Wed Oct 21 16:20:12 2026.
+Elaborating source file "cpu.nl.v"
+Elaborating source file "sky130_sram_1kbyte_1rw1r_8x1024_8.v"
+Elaborating source file "caravel_mgmt_soc_litex/verilog/cvc-pdk/primitives_hd.v"
+Elaborating source file "caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v"
+Elaborating source file "tb_cpu_cvc.sv"
+**cpu.nl.v(101457) WARN** [531] clkload0(sky130_fd_sc_hd__clkbuf_4) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(101458) WARN** [531] clkload1(sky130_fd_sc_hd__clkbuf_4) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(101459) WARN** [531] clkload2(sky130_fd_sc_hd__clkbuf_4) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(101858) WARN** [531] sram_macro0_537(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(101859) WARN** [531] sram_macro0_538(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(101860) WARN** [531] sram_macro0_539(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(101861) WARN** [531] sram_macro0_540(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(101862) WARN** [531] sram_macro0_541(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(101863) WARN** [531] sram_macro0_542(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(101864) WARN** [531] sram_macro0_543(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(101865) WARN** [531] sram_macro0_544(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(101866) WARN** [531] sram_macro0_545(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(101867) WARN** [531] sram_macro0_546(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(101868) WARN** [531] sram_macro0_547(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(101869) WARN** [531] sram_macro0_548(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(101870) WARN** [531] sram_macro0_549(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(101871) WARN** [531] sram_macro0_550(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(101872) WARN** [531] sram_macro0_551(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(101873) WARN** [531] sram_macro0_657(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(101874) WARN** [531] sram_macro0_658(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(101925) WARN** [531] sram_macro1_552(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(101926) WARN** [531] sram_macro1_553(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(101927) WARN** [531] sram_macro1_554(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(101928) WARN** [531] sram_macro1_555(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(101929) WARN** [531] sram_macro1_556(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(101930) WARN** [531] sram_macro1_557(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(101931) WARN** [531] sram_macro1_558(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(101932) WARN** [531] sram_macro1_559(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(101933) WARN** [531] sram_macro1_560(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(101934) WARN** [531] sram_macro1_561(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(101935) WARN** [531] sram_macro1_562(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(101936) WARN** [531] sram_macro1_563(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(101937) WARN** [531] sram_macro1_564(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(101938) WARN** [531] sram_macro1_565(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(101939) WARN** [531] sram_macro1_566(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(101940) WARN** [531] sram_macro1_659(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(101941) WARN** [531] sram_macro1_660(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(101992) WARN** [531] sram_macro2_567(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(101993) WARN** [531] sram_macro2_568(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(101994) WARN** [531] sram_macro2_569(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(101995) WARN** [531] sram_macro2_570(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(101996) WARN** [531] sram_macro2_571(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(101997) WARN** [531] sram_macro2_572(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(101998) WARN** [531] sram_macro2_573(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(101999) WARN** [531] sram_macro2_574(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(102000) WARN** [531] sram_macro2_575(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(102001) WARN** [531] sram_macro2_576(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(102002) WARN** [531] sram_macro2_577(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(102003) WARN** [531] sram_macro2_578(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(102004) WARN** [531] sram_macro2_579(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(102005) WARN** [531] sram_macro2_580(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(102006) WARN** [531] sram_macro2_581(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(102007) WARN** [531] sram_macro2_661(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(102008) WARN** [531] sram_macro2_662(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(102059) WARN** [531] sram_macro3_582(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(102060) WARN** [531] sram_macro3_583(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(102061) WARN** [531] sram_macro3_584(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(102062) WARN** [531] sram_macro3_585(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(102063) WARN** [531] sram_macro3_586(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(102064) WARN** [531] sram_macro3_587(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(102065) WARN** [531] sram_macro3_588(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(102066) WARN** [531] sram_macro3_589(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(102067) WARN** [531] sram_macro3_590(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(102068) WARN** [531] sram_macro3_591(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(102069) WARN** [531] sram_macro3_592(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(102070) WARN** [531] sram_macro3_593(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(102071) WARN** [531] sram_macro3_594(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(102072) WARN** [531] sram_macro3_595(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(102073) WARN** [531] sram_macro3_596(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(102074) WARN** [531] sram_macro3_663(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(102075) WARN** [531] sram_macro3_664(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(102126) WARN** [531] sram_macro4_597(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(102127) WARN** [531] sram_macro4_598(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(102128) WARN** [531] sram_macro4_599(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(102129) WARN** [531] sram_macro4_600(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(102130) WARN** [531] sram_macro4_601(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(102131) WARN** [531] sram_macro4_602(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(102132) WARN** [531] sram_macro4_603(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(102133) WARN** [531] sram_macro4_604(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(102134) WARN** [531] sram_macro4_605(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(102135) WARN** [531] sram_macro4_606(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(102136) WARN** [531] sram_macro4_607(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(102137) WARN** [531] sram_macro4_608(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(102138) WARN** [531] sram_macro4_609(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(102139) WARN** [531] sram_macro4_610(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(102140) WARN** [531] sram_macro4_611(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(102141) WARN** [531] sram_macro4_665(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(102142) WARN** [531] sram_macro4_666(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(102193) WARN** [531] sram_macro5_612(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(102194) WARN** [531] sram_macro5_613(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(102195) WARN** [531] sram_macro5_614(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(102196) WARN** [531] sram_macro5_615(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(102197) WARN** [531] sram_macro5_616(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(102198) WARN** [531] sram_macro5_617(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(102199) WARN** [531] sram_macro5_618(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(102200) WARN** [531] sram_macro5_619(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(102201) WARN** [531] sram_macro5_620(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(102202) WARN** [531] sram_macro5_621(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(102203) WARN** [531] sram_macro5_622(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(102204) WARN** [531] sram_macro5_623(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(102205) WARN** [531] sram_macro5_624(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(102206) WARN** [531] sram_macro5_625(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(102207) WARN** [531] sram_macro5_626(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(102208) WARN** [531] sram_macro5_667(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(102209) WARN** [531] sram_macro5_668(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(102260) WARN** [531] sram_macro6_627(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(102261) WARN** [531] sram_macro6_628(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(102262) WARN** [531] sram_macro6_629(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(102263) WARN** [531] sram_macro6_630(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(102264) WARN** [531] sram_macro6_631(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(102265) WARN** [531] sram_macro6_632(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(102266) WARN** [531] sram_macro6_633(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(102267) WARN** [531] sram_macro6_634(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(102268) WARN** [531] sram_macro6_635(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(102269) WARN** [531] sram_macro6_636(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(102270) WARN** [531] sram_macro6_637(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(102271) WARN** [531] sram_macro6_638(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(102272) WARN** [531] sram_macro6_639(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(102273) WARN** [531] sram_macro6_640(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(102274) WARN** [531] sram_macro6_641(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(102275) WARN** [531] sram_macro6_669(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(102276) WARN** [531] sram_macro6_670(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(102327) WARN** [531] sram_macro7_642(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(102328) WARN** [531] sram_macro7_643(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(102329) WARN** [531] sram_macro7_644(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(102330) WARN** [531] sram_macro7_645(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(102331) WARN** [531] sram_macro7_646(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(102332) WARN** [531] sram_macro7_647(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(102333) WARN** [531] sram_macro7_648(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(102334) WARN** [531] sram_macro7_649(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(102335) WARN** [531] sram_macro7_650(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(102336) WARN** [531] sram_macro7_651(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(102337) WARN** [531] sram_macro7_652(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(102338) WARN** [531] sram_macro7_653(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(102339) WARN** [531] sram_macro7_654(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(102340) WARN** [531] sram_macro7_655(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(102341) WARN** [531] sram_macro7_656(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(102342) WARN** [531] sram_macro7_671(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**cpu.nl.v(102343) WARN** [531] sram_macro7_672(sky130_fd_sc_hd__conb_1) explicit connection list fewer ports 1 connected than type's 2
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(903) WARN** [597] top level module sky130_fd_sc_hd__a2bb2o_4 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(1441) WARN** [597] top level module sky130_fd_sc_hd__a2bb2oi_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(1630) WARN** [597] top level module sky130_fd_sc_hd__a2bb2oi_2 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(1819) WARN** [597] top level module sky130_fd_sc_hd__a2bb2oi_4 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(2331) WARN** [597] top level module sky130_fd_sc_hd__a21bo_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(2669) WARN** [597] top level module sky130_fd_sc_hd__a21bo_4 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(3179) WARN** [597] top level module sky130_fd_sc_hd__a21boi_0 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(3348) WARN** [597] top level module sky130_fd_sc_hd__a21boi_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(3686) WARN** [597] top level module sky130_fd_sc_hd__a21boi_4 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(4182) WARN** [597] top level module sky130_fd_sc_hd__a21o_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(4518) WARN** [597] top level module sky130_fd_sc_hd__a21o_4 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(5014) WARN** [597] top level module sky130_fd_sc_hd__a21oi_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(5350) WARN** [597] top level module sky130_fd_sc_hd__a21oi_4 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(5872) WARN** [597] top level module sky130_fd_sc_hd__a22o_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(6248) WARN** [597] top level module sky130_fd_sc_hd__a22o_4 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(6780) WARN** [597] top level module sky130_fd_sc_hd__a22oi_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(7156) WARN** [597] top level module sky130_fd_sc_hd__a22oi_4 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(7678) WARN** [597] top level module sky130_fd_sc_hd__a31o_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(8046) WARN** [597] top level module sky130_fd_sc_hd__a31o_4 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(8566) WARN** [597] top level module sky130_fd_sc_hd__a31oi_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(8934) WARN** [597] top level module sky130_fd_sc_hd__a31oi_4 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(9492) WARN** [597] top level module sky130_fd_sc_hd__a32o_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(9926) WARN** [597] top level module sky130_fd_sc_hd__a32o_4 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(10500) WARN** [597] top level module sky130_fd_sc_hd__a32oi_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(10717) WARN** [597] top level module sky130_fd_sc_hd__a32oi_2 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(10934) WARN** [597] top level module sky130_fd_sc_hd__a32oi_4 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(11490) WARN** [597] top level module sky130_fd_sc_hd__a41o_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(11698) WARN** [597] top level module sky130_fd_sc_hd__a41o_2 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(11906) WARN** [597] top level module sky130_fd_sc_hd__a41o_4 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(12458) WARN** [597] top level module sky130_fd_sc_hd__a41oi_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(12666) WARN** [597] top level module sky130_fd_sc_hd__a41oi_2 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(12874) WARN** [597] top level module sky130_fd_sc_hd__a41oi_4 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(13404) WARN** [597] top level module sky130_fd_sc_hd__a211o_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(14280) WARN** [597] top level module sky130_fd_sc_hd__a211oi_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(15188) WARN** [597] top level module sky130_fd_sc_hd__a221o_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(15612) WARN** [597] top level module sky130_fd_sc_hd__a221o_4 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(16176) WARN** [597] top level module sky130_fd_sc_hd__a221oi_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(16600) WARN** [597] top level module sky130_fd_sc_hd__a221oi_4 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(17216) WARN** [597] top level module sky130_fd_sc_hd__a222oi_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(17804) WARN** [597] top level module sky130_fd_sc_hd__a311o_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(18008) WARN** [597] top level module sky130_fd_sc_hd__a311o_2 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(18212) WARN** [597] top level module sky130_fd_sc_hd__a311o_4 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(18760) WARN** [597] top level module sky130_fd_sc_hd__a311oi_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(18964) WARN** [597] top level module sky130_fd_sc_hd__a311oi_2 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(19168) WARN** [597] top level module sky130_fd_sc_hd__a311oi_4 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(19710) WARN** [597] top level module sky130_fd_sc_hd__a2111o_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(20094) WARN** [597] top level module sky130_fd_sc_hd__a2111o_4 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(20630) WARN** [597] top level module sky130_fd_sc_hd__a2111oi_0 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(20822) WARN** [597] top level module sky130_fd_sc_hd__a2111oi_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(21014) WARN** [597] top level module sky130_fd_sc_hd__a2111oi_2 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(21206) WARN** [597] top level module sky130_fd_sc_hd__a2111oi_4 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(21680) WARN** [597] top level module sky130_fd_sc_hd__and2_0 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(21834) WARN** [597] top level module sky130_fd_sc_hd__and2_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(22142) WARN** [597] top level module sky130_fd_sc_hd__and2_4 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(22606) WARN** [597] top level module sky130_fd_sc_hd__and2b_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(22914) WARN** [597] top level module sky130_fd_sc_hd__and2b_4 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(23382) WARN** [597] top level module sky130_fd_sc_hd__and3_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(24186) WARN** [597] top level module sky130_fd_sc_hd__and3b_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(24510) WARN** [597] top level module sky130_fd_sc_hd__and3b_4 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(24994) WARN** [597] top level module sky130_fd_sc_hd__and4_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(25164) WARN** [597] top level module sky130_fd_sc_hd__and4_2 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(25334) WARN** [597] top level module sky130_fd_sc_hd__and4_4 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(25830) WARN** [597] top level module sky130_fd_sc_hd__and4b_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(26000) WARN** [597] top level module sky130_fd_sc_hd__and4b_2 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(26170) WARN** [597] top level module sky130_fd_sc_hd__and4b_4 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(26666) WARN** [597] top level module sky130_fd_sc_hd__and4bb_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(27006) WARN** [597] top level module sky130_fd_sc_hd__and4bb_4 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(27458) WARN** [597] top level module sky130_fd_sc_hd__buf_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(28334) WARN** [597] top level module sky130_fd_sc_hd__buf_16 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(28774) WARN** [597] top level module sky130_fd_sc_hd__bufbuf_8 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(28920) WARN** [597] top level module sky130_fd_sc_hd__bufbuf_16 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(29360) WARN** [597] top level module sky130_fd_sc_hd__bufinv_8 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(29506) WARN** [597] top level module sky130_fd_sc_hd__bufinv_16 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(30976) WARN** [597] top level module sky130_fd_sc_hd__clkdlybuf4s15_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(31123) WARN** [597] top level module sky130_fd_sc_hd__clkdlybuf4s15_2 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(31569) WARN** [597] top level module sky130_fd_sc_hd__clkdlybuf4s18_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(31716) WARN** [597] top level module sky130_fd_sc_hd__clkdlybuf4s18_2 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(32309) WARN** [597] top level module sky130_fd_sc_hd__clkdlybuf4s25_2 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(32755) WARN** [597] top level module sky130_fd_sc_hd__clkdlybuf4s50_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(32902) WARN** [597] top level module sky130_fd_sc_hd__clkdlybuf4s50_2 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(33342) WARN** [597] top level module sky130_fd_sc_hd__clkinv_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(33488) WARN** [597] top level module sky130_fd_sc_hd__clkinv_2 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(33634) WARN** [597] top level module sky130_fd_sc_hd__clkinv_4 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(33780) WARN** [597] top level module sky130_fd_sc_hd__clkinv_8 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(33926) WARN** [597] top level module sky130_fd_sc_hd__clkinv_16 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(34366) WARN** [597] top level module sky130_fd_sc_hd__clkinvlp_2 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(34512) WARN** [597] top level module sky130_fd_sc_hd__clkinvlp_4 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(35591) WARN** [597] top level module sky130_fd_sc_hd__decap_12 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(36125) WARN** [597] top level module sky130_fd_sc_hd__dfbbn_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(36337) WARN** [597] top level module sky130_fd_sc_hd__dfbbn_2 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(36921) WARN** [597] top level module sky130_fd_sc_hd__dfbbp_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(37470) WARN** [597] top level module sky130_fd_sc_hd__dfrbp_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(37662) WARN** [597] top level module sky130_fd_sc_hd__dfrbp_2 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(38204) WARN** [597] top level module sky130_fd_sc_hd__dfrtn_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(38731) WARN** [597] top level module sky130_fd_sc_hd__dfrtp_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(39098) WARN** [597] top level module sky130_fd_sc_hd__dfrtp_4 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(39633) WARN** [597] top level module sky130_fd_sc_hd__dfsbp_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(39821) WARN** [597] top level module sky130_fd_sc_hd__dfsbp_2 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(40344) WARN** [597] top level module sky130_fd_sc_hd__dfstp_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(40526) WARN** [597] top level module sky130_fd_sc_hd__dfstp_2 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(40708) WARN** [597] top level module sky130_fd_sc_hd__dfstp_4 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(41210) WARN** [597] top level module sky130_fd_sc_hd__dfxbp_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(41385) WARN** [597] top level module sky130_fd_sc_hd__dfxbp_2 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(41874) WARN** [597] top level module sky130_fd_sc_hd__dfxtp_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(43041) WARN** [597] top level module sky130_fd_sc_hd__dlclkp_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(43207) WARN** [597] top level module sky130_fd_sc_hd__dlclkp_2 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(43371) WARN** [597] top level module sky130_fd_sc_hd__dlclkp_4 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(43916) WARN** [597] top level module sky130_fd_sc_hd__dlrbn_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(44110) WARN** [597] top level module sky130_fd_sc_hd__dlrbn_2 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(44661) WARN** [597] top level module sky130_fd_sc_hd__dlrbp_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(44855) WARN** [597] top level module sky130_fd_sc_hd__dlrbp_2 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(45390) WARN** [597] top level module sky130_fd_sc_hd__dlrtn_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(45570) WARN** [597] top level module sky130_fd_sc_hd__dlrtn_2 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(45751) WARN** [597] top level module sky130_fd_sc_hd__dlrtn_4 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(46276) WARN** [597] top level module sky130_fd_sc_hd__dlrtp_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(46459) WARN** [597] top level module sky130_fd_sc_hd__dlrtp_2 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(46642) WARN** [597] top level module sky130_fd_sc_hd__dlrtp_4 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(47155) WARN** [597] top level module sky130_fd_sc_hd__dlxbn_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(47334) WARN** [597] top level module sky130_fd_sc_hd__dlxbn_2 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(47836) WARN** [597] top level module sky130_fd_sc_hd__dlxbp_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(48327) WARN** [597] top level module sky130_fd_sc_hd__dlxtn_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(48494) WARN** [597] top level module sky130_fd_sc_hd__dlxtn_2 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(48663) WARN** [597] top level module sky130_fd_sc_hd__dlxtn_4 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(49141) WARN** [597] top level module sky130_fd_sc_hd__dlxtp_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(49592) WARN** [597] top level module sky130_fd_sc_hd__dlygate4sd1_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(50032) WARN** [597] top level module sky130_fd_sc_hd__dlygate4sd2_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(50472) WARN** [597] top level module sky130_fd_sc_hd__dlygate4sd3_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(50918) WARN** [597] top level module sky130_fd_sc_hd__dlymetal6s2s_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(51364) WARN** [597] top level module sky130_fd_sc_hd__dlymetal6s4s_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(51810) WARN** [597] top level module sky130_fd_sc_hd__dlymetal6s6s_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(52254) WARN** [597] top level module sky130_fd_sc_hd__ebufn_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(52408) WARN** [597] top level module sky130_fd_sc_hd__ebufn_2 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(52562) WARN** [597] top level module sky130_fd_sc_hd__ebufn_4 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(52716) WARN** [597] top level module sky130_fd_sc_hd__ebufn_8 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(53237) WARN** [597] top level module sky130_fd_sc_hd__edfxbp_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(53757) WARN** [597] top level module sky130_fd_sc_hd__edfxtp_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(54216) WARN** [597] top level module sky130_fd_sc_hd__einvn_0 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(54370) WARN** [597] top level module sky130_fd_sc_hd__einvn_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(54524) WARN** [597] top level module sky130_fd_sc_hd__einvn_2 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(54678) WARN** [597] top level module sky130_fd_sc_hd__einvn_4 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(54832) WARN** [597] top level module sky130_fd_sc_hd__einvn_8 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(55280) WARN** [597] top level module sky130_fd_sc_hd__einvp_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(55434) WARN** [597] top level module sky130_fd_sc_hd__einvp_2 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(55588) WARN** [597] top level module sky130_fd_sc_hd__einvp_4 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(55742) WARN** [597] top level module sky130_fd_sc_hd__einvp_8 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(56300) WARN** [597] top level module sky130_fd_sc_hd__fa_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(56498) WARN** [597] top level module sky130_fd_sc_hd__fa_2 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(56696) WARN** [597] top level module sky130_fd_sc_hd__fa_4 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(57252) WARN** [597] top level module sky130_fd_sc_hd__fah_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(57816) WARN** [597] top level module sky130_fd_sc_hd__fahcin_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(58372) WARN** [597] top level module sky130_fd_sc_hd__fahcon_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(58925) WARN** [597] top level module sky130_fd_sc_hd__fill_4 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(59009) WARN** [597] top level module sky130_fd_sc_hd__fill_8 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(59459) WARN** [597] top level module sky130_fd_sc_hd__ha_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(59627) WARN** [597] top level module sky130_fd_sc_hd__ha_2 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(59795) WARN** [597] top level module sky130_fd_sc_hd__ha_4 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(60246) WARN** [597] top level module sky130_fd_sc_hd__inv_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(60477) WARN** [597] top level module sky130_fd_sc_hd__inv_4 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(60603) WARN** [597] top level module sky130_fd_sc_hd__inv_6 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(60895) WARN** [597] top level module sky130_fd_sc_hd__inv_12 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(61041) WARN** [597] top level module sky130_fd_sc_hd__inv_16 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(61401) WARN** [597] top level module sky130_fd_sc_hd__lpflow_bleeder_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(61846) WARN** [597] top level module sky130_fd_sc_hd__lpflow_clkbufkapwr_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(61996) WARN** [597] top level module sky130_fd_sc_hd__lpflow_clkbufkapwr_2 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(62146) WARN** [597] top level module sky130_fd_sc_hd__lpflow_clkbufkapwr_4 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(62296) WARN** [597] top level module sky130_fd_sc_hd__lpflow_clkbufkapwr_8 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(62446) WARN** [597] top level module sky130_fd_sc_hd__lpflow_clkbufkapwr_16 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(62895) WARN** [597] top level module sky130_fd_sc_hd__lpflow_clkinvkapwr_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(63045) WARN** [597] top level module sky130_fd_sc_hd__lpflow_clkinvkapwr_2 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(63195) WARN** [597] top level module sky130_fd_sc_hd__lpflow_clkinvkapwr_4 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(63345) WARN** [597] top level module sky130_fd_sc_hd__lpflow_clkinvkapwr_8 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(63495) WARN** [597] top level module sky130_fd_sc_hd__lpflow_clkinvkapwr_16 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(63864) WARN** [597] top level module sky130_fd_sc_hd__lpflow_decapkapwr_3 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(63953) WARN** [597] top level module sky130_fd_sc_hd__lpflow_decapkapwr_4 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(64042) WARN** [597] top level module sky130_fd_sc_hd__lpflow_decapkapwr_6 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(64131) WARN** [597] top level module sky130_fd_sc_hd__lpflow_decapkapwr_8 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(64220) WARN** [597] top level module sky130_fd_sc_hd__lpflow_decapkapwr_12 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(64640) WARN** [597] top level module sky130_fd_sc_hd__lpflow_inputiso0n_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(65108) WARN** [597] top level module sky130_fd_sc_hd__lpflow_inputiso0p_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(65576) WARN** [597] top level module sky130_fd_sc_hd__lpflow_inputiso1n_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(66032) WARN** [597] top level module sky130_fd_sc_hd__lpflow_inputiso1p_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(66501) WARN** [597] top level module sky130_fd_sc_hd__lpflow_inputisolatch_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(66985) WARN** [597] top level module sky130_fd_sc_hd__lpflow_isobufsrc_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(67141) WARN** [597] top level module sky130_fd_sc_hd__lpflow_isobufsrc_2 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(67297) WARN** [597] top level module sky130_fd_sc_hd__lpflow_isobufsrc_4 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(67453) WARN** [597] top level module sky130_fd_sc_hd__lpflow_isobufsrc_8 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(67609) WARN** [597] top level module sky130_fd_sc_hd__lpflow_isobufsrc_16 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(68103) WARN** [597] top level module sky130_fd_sc_hd__lpflow_isobufsrckapwr_16 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(68558) WARN** [597] top level module sky130_fd_sc_hd__lpflow_lsbuf_lh_hl_isowell_tap_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(68708) WARN** [597] top level module sky130_fd_sc_hd__lpflow_lsbuf_lh_hl_isowell_tap_2 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(68858) WARN** [597] top level module sky130_fd_sc_hd__lpflow_lsbuf_lh_hl_isowell_tap_4 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(69309) WARN** [597] top level module sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_4 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(69754) WARN** [597] top level module sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_tap_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(69903) WARN** [597] top level module sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_tap_2 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(70052) WARN** [597] top level module sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_tap_4 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(70406) WARN** [597] top level module sky130_fd_sc_hd__macro_sparecell in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(70885) WARN** [597] top level module sky130_fd_sc_hd__maj3_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(71053) WARN** [597] top level module sky130_fd_sc_hd__maj3_2 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(71221) WARN** [597] top level module sky130_fd_sc_hd__maj3_4 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(71871) WARN** [597] top level module sky130_fd_sc_hd__mux2_2 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(72039) WARN** [597] top level module sky130_fd_sc_hd__mux2_4 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(72689) WARN** [597] top level module sky130_fd_sc_hd__mux2i_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(72857) WARN** [597] top level module sky130_fd_sc_hd__mux2i_2 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(73025) WARN** [597] top level module sky130_fd_sc_hd__mux2i_4 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(73598) WARN** [597] top level module sky130_fd_sc_hd__mux4_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(73900) WARN** [597] top level module sky130_fd_sc_hd__mux4_2 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(74202) WARN** [597] top level module sky130_fd_sc_hd__mux4_4 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(74732) WARN** [597] top level module sky130_fd_sc_hd__nand2_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(75040) WARN** [597] top level module sky130_fd_sc_hd__nand2_4 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(75194) WARN** [597] top level module sky130_fd_sc_hd__nand2_8 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(75658) WARN** [597] top level module sky130_fd_sc_hd__nand2b_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(75966) WARN** [597] top level module sky130_fd_sc_hd__nand2b_4 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(76434) WARN** [597] top level module sky130_fd_sc_hd__nand3_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(77238) WARN** [597] top level module sky130_fd_sc_hd__nand3b_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(77562) WARN** [597] top level module sky130_fd_sc_hd__nand3b_4 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(78046) WARN** [597] top level module sky130_fd_sc_hd__nand4_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(78216) WARN** [597] top level module sky130_fd_sc_hd__nand4_2 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(78386) WARN** [597] top level module sky130_fd_sc_hd__nand4_4 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(78882) WARN** [597] top level module sky130_fd_sc_hd__nand4b_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(79052) WARN** [597] top level module sky130_fd_sc_hd__nand4b_2 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(79222) WARN** [597] top level module sky130_fd_sc_hd__nand4b_4 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(79718) WARN** [597] top level module sky130_fd_sc_hd__nand4bb_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(79888) WARN** [597] top level module sky130_fd_sc_hd__nand4bb_2 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(80058) WARN** [597] top level module sky130_fd_sc_hd__nand4bb_4 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(80522) WARN** [597] top level module sky130_fd_sc_hd__nor2_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(80830) WARN** [597] top level module sky130_fd_sc_hd__nor2_4 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(80984) WARN** [597] top level module sky130_fd_sc_hd__nor2_8 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(81460) WARN** [597] top level module sky130_fd_sc_hd__nor2b_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(81616) WARN** [597] top level module sky130_fd_sc_hd__nor2b_2 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(81772) WARN** [597] top level module sky130_fd_sc_hd__nor2b_4 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(82252) WARN** [597] top level module sky130_fd_sc_hd__nor3_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(82580) WARN** [597] top level module sky130_fd_sc_hd__nor3_4 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(83072) WARN** [597] top level module sky130_fd_sc_hd__nor3b_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(83236) WARN** [597] top level module sky130_fd_sc_hd__nor3b_2 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(83896) WARN** [597] top level module sky130_fd_sc_hd__nor4_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(84736) WARN** [597] top level module sky130_fd_sc_hd__nor4b_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(84906) WARN** [597] top level module sky130_fd_sc_hd__nor4b_2 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(85076) WARN** [597] top level module sky130_fd_sc_hd__nor4b_4 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(85572) WARN** [597] top level module sky130_fd_sc_hd__nor4bb_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(85742) WARN** [597] top level module sky130_fd_sc_hd__nor4bb_2 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(85912) WARN** [597] top level module sky130_fd_sc_hd__nor4bb_4 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(86436) WARN** [597] top level module sky130_fd_sc_hd__o2bb2a_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(86812) WARN** [597] top level module sky130_fd_sc_hd__o2bb2a_4 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(87344) WARN** [597] top level module sky130_fd_sc_hd__o2bb2ai_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(87532) WARN** [597] top level module sky130_fd_sc_hd__o2bb2ai_2 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(87720) WARN** [597] top level module sky130_fd_sc_hd__o2bb2ai_4 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(88226) WARN** [597] top level module sky130_fd_sc_hd__o21a_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(88562) WARN** [597] top level module sky130_fd_sc_hd__o21a_4 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(89058) WARN** [597] top level module sky130_fd_sc_hd__o21ai_0 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(89226) WARN** [597] top level module sky130_fd_sc_hd__o21ai_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(89562) WARN** [597] top level module sky130_fd_sc_hd__o21ai_4 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(90064) WARN** [597] top level module sky130_fd_sc_hd__o21ba_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(90402) WARN** [597] top level module sky130_fd_sc_hd__o21ba_4 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(90912) WARN** [597] top level module sky130_fd_sc_hd__o21bai_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(91250) WARN** [597] top level module sky130_fd_sc_hd__o21bai_4 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(91772) WARN** [597] top level module sky130_fd_sc_hd__o22a_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(92148) WARN** [597] top level module sky130_fd_sc_hd__o22a_4 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(92680) WARN** [597] top level module sky130_fd_sc_hd__o22ai_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(92868) WARN** [597] top level module sky130_fd_sc_hd__o22ai_2 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(93056) WARN** [597] top level module sky130_fd_sc_hd__o22ai_4 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(93578) WARN** [597] top level module sky130_fd_sc_hd__o31a_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(93946) WARN** [597] top level module sky130_fd_sc_hd__o31a_4 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(94466) WARN** [597] top level module sky130_fd_sc_hd__o31ai_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(94650) WARN** [597] top level module sky130_fd_sc_hd__o31ai_2 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(95386) WARN** [597] top level module sky130_fd_sc_hd__o32a_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(95602) WARN** [597] top level module sky130_fd_sc_hd__o32a_2 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(95818) WARN** [597] top level module sky130_fd_sc_hd__o32a_4 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(96386) WARN** [597] top level module sky130_fd_sc_hd__o32ai_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(96602) WARN** [597] top level module sky130_fd_sc_hd__o32ai_2 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(96818) WARN** [597] top level module sky130_fd_sc_hd__o32ai_4 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(97374) WARN** [597] top level module sky130_fd_sc_hd__o41a_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(97582) WARN** [597] top level module sky130_fd_sc_hd__o41a_2 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(97790) WARN** [597] top level module sky130_fd_sc_hd__o41a_4 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(98342) WARN** [597] top level module sky130_fd_sc_hd__o41ai_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(98550) WARN** [597] top level module sky130_fd_sc_hd__o41ai_2 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(98758) WARN** [597] top level module sky130_fd_sc_hd__o41ai_4 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(99288) WARN** [597] top level module sky130_fd_sc_hd__o211a_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(99648) WARN** [597] top level module sky130_fd_sc_hd__o211a_4 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(100164) WARN** [597] top level module sky130_fd_sc_hd__o211ai_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(100524) WARN** [597] top level module sky130_fd_sc_hd__o211ai_4 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(101072) WARN** [597] top level module sky130_fd_sc_hd__o221a_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(101496) WARN** [597] top level module sky130_fd_sc_hd__o221a_4 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(102060) WARN** [597] top level module sky130_fd_sc_hd__o221ai_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(102272) WARN** [597] top level module sky130_fd_sc_hd__o221ai_2 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(102484) WARN** [597] top level module sky130_fd_sc_hd__o221ai_4 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(103036) WARN** [597] top level module sky130_fd_sc_hd__o311a_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(103444) WARN** [597] top level module sky130_fd_sc_hd__o311a_4 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(103992) WARN** [597] top level module sky130_fd_sc_hd__o311ai_0 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(104196) WARN** [597] top level module sky130_fd_sc_hd__o311ai_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(104400) WARN** [597] top level module sky130_fd_sc_hd__o311ai_2 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(104604) WARN** [597] top level module sky130_fd_sc_hd__o311ai_4 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(105146) WARN** [597] top level module sky130_fd_sc_hd__o2111a_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(105338) WARN** [597] top level module sky130_fd_sc_hd__o2111a_2 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(105530) WARN** [597] top level module sky130_fd_sc_hd__o2111a_4 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(106066) WARN** [597] top level module sky130_fd_sc_hd__o2111ai_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(106258) WARN** [597] top level module sky130_fd_sc_hd__o2111ai_2 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(106450) WARN** [597] top level module sky130_fd_sc_hd__o2111ai_4 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(106924) WARN** [597] top level module sky130_fd_sc_hd__or2_0 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(107078) WARN** [597] top level module sky130_fd_sc_hd__or2_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(107386) WARN** [597] top level module sky130_fd_sc_hd__or2_4 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(107850) WARN** [597] top level module sky130_fd_sc_hd__or2b_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(108004) WARN** [597] top level module sky130_fd_sc_hd__or2b_2 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(108158) WARN** [597] top level module sky130_fd_sc_hd__or2b_4 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(108626) WARN** [597] top level module sky130_fd_sc_hd__or3_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(108950) WARN** [597] top level module sky130_fd_sc_hd__or3_4 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(109430) WARN** [597] top level module sky130_fd_sc_hd__or3b_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(110238) WARN** [597] top level module sky130_fd_sc_hd__or4_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(111074) WARN** [597] top level module sky130_fd_sc_hd__or4b_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(111414) WARN** [597] top level module sky130_fd_sc_hd__or4b_4 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(111910) WARN** [597] top level module sky130_fd_sc_hd__or4bb_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(112250) WARN** [597] top level module sky130_fd_sc_hd__or4bb_4 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(112702) WARN** [597] top level module sky130_fd_sc_hd__probe_p_8 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(113142) WARN** [597] top level module sky130_fd_sc_hd__probec_p_8 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(113754) WARN** [597] top level module sky130_fd_sc_hd__sdfbbn_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(113981) WARN** [597] top level module sky130_fd_sc_hd__sdfbbn_2 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(114629) WARN** [597] top level module sky130_fd_sc_hd__sdfbbp_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(115243) WARN** [597] top level module sky130_fd_sc_hd__sdfrbp_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(115452) WARN** [597] top level module sky130_fd_sc_hd__sdfrbp_2 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(116047) WARN** [597] top level module sky130_fd_sc_hd__sdfrtn_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(116633) WARN** [597] top level module sky130_fd_sc_hd__sdfrtp_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(116837) WARN** [597] top level module sky130_fd_sc_hd__sdfrtp_2 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(117037) WARN** [597] top level module sky130_fd_sc_hd__sdfrtp_4 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(117638) WARN** [597] top level module sky130_fd_sc_hd__sdfsbp_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(117848) WARN** [597] top level module sky130_fd_sc_hd__sdfsbp_2 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(118435) WARN** [597] top level module sky130_fd_sc_hd__sdfstp_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(118636) WARN** [597] top level module sky130_fd_sc_hd__sdfstp_2 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(118836) WARN** [597] top level module sky130_fd_sc_hd__sdfstp_4 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(119396) WARN** [597] top level module sky130_fd_sc_hd__sdfxbp_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(119590) WARN** [597] top level module sky130_fd_sc_hd__sdfxbp_2 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(120132) WARN** [597] top level module sky130_fd_sc_hd__sdfxtp_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(120318) WARN** [597] top level module sky130_fd_sc_hd__sdfxtp_2 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(120505) WARN** [597] top level module sky130_fd_sc_hd__sdfxtp_4 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(121039) WARN** [597] top level module sky130_fd_sc_hd__sdlclkp_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(121215) WARN** [597] top level module sky130_fd_sc_hd__sdlclkp_2 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(121391) WARN** [597] top level module sky130_fd_sc_hd__sdlclkp_4 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(121967) WARN** [597] top level module sky130_fd_sc_hd__sedfxbp_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(122173) WARN** [597] top level module sky130_fd_sc_hd__sedfxbp_2 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(122750) WARN** [597] top level module sky130_fd_sc_hd__sedfxtp_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(122948) WARN** [597] top level module sky130_fd_sc_hd__sedfxtp_2 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(123145) WARN** [597] top level module sky130_fd_sc_hd__sedfxtp_4 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(123523) WARN** [597] top level module sky130_fd_sc_hd__tap_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(123607) WARN** [597] top level module sky130_fd_sc_hd__tap_2 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(123933) WARN** [597] top level module sky130_fd_sc_hd__tapvgnd2_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(124259) WARN** [597] top level module sky130_fd_sc_hd__tapvgnd_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(125012) WARN** [597] top level module sky130_fd_sc_hd__xnor2_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(125332) WARN** [597] top level module sky130_fd_sc_hd__xnor2_4 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(125811) WARN** [597] top level module sky130_fd_sc_hd__xnor3_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(125991) WARN** [597] top level module sky130_fd_sc_hd__xnor3_2 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(126171) WARN** [597] top level module sky130_fd_sc_hd__xnor3_4 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(126654) WARN** [597] top level module sky130_fd_sc_hd__xor2_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(126974) WARN** [597] top level module sky130_fd_sc_hd__xor2_4 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(127465) WARN** [597] top level module sky130_fd_sc_hd__xor3_1 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(127647) WARN** [597] top level module sky130_fd_sc_hd__xor3_2 in `celldefine region but cannot be a cell
+**caravel_mgmt_soc_litex/verilog/cvc-pdk/sky130_fd_sc_hd.v(127829) WARN** [597] top level module sky130_fd_sc_hd__xor3_4 in `celldefine region but cannot be a cell
+Highest level modules:
+sky130_fd_sc_hd__a2bb2o_1
+sky130_fd_sc_hd__a2bb2o_4
+sky130_fd_sc_hd__a2bb2oi_1
+sky130_fd_sc_hd__a2bb2oi_2
+sky130_fd_sc_hd__a2bb2oi_4
+sky130_fd_sc_hd__a21bo_1
+sky130_fd_sc_hd__a21bo_4
+sky130_fd_sc_hd__a21boi_0
+sky130_fd_sc_hd__a21boi_1
+sky130_fd_sc_hd__a21boi_4
+sky130_fd_sc_hd__a21o_1
+sky130_fd_sc_hd__a21o_4
+sky130_fd_sc_hd__a21oi_1
+sky130_fd_sc_hd__a21oi_4
+sky130_fd_sc_hd__a22o_1
+sky130_fd_sc_hd__a22o_4
+sky130_fd_sc_hd__a22oi_1
+sky130_fd_sc_hd__a22oi_4
+sky130_fd_sc_hd__a31o_1
+sky130_fd_sc_hd__a31o_4
+sky130_fd_sc_hd__a31oi_1
+sky130_fd_sc_hd__a31oi_4
+sky130_fd_sc_hd__a32o_1
+sky130_fd_sc_hd__a32o_4
+sky130_fd_sc_hd__a32oi_1
+sky130_fd_sc_hd__a32oi_2
+sky130_fd_sc_hd__a32oi_4
+sky130_fd_sc_hd__a41o_1
+sky130_fd_sc_hd__a41o_2
+sky130_fd_sc_hd__a41o_4
+sky130_fd_sc_hd__a41oi_1
+sky130_fd_sc_hd__a41oi_2
+sky130_fd_sc_hd__a41oi_4
+sky130_fd_sc_hd__a211o_1
+sky130_fd_sc_hd__a211oi_1
+sky130_fd_sc_hd__a221o_1
+sky130_fd_sc_hd__a221o_4
+sky130_fd_sc_hd__a221oi_1
+sky130_fd_sc_hd__a221oi_4
+sky130_fd_sc_hd__a222oi_1
+sky130_fd_sc_hd__a311o_1
+sky130_fd_sc_hd__a311o_2
+sky130_fd_sc_hd__a311o_4
+sky130_fd_sc_hd__a311oi_1
+sky130_fd_sc_hd__a311oi_2
+sky130_fd_sc_hd__a311oi_4
+sky130_fd_sc_hd__a2111o_1
+sky130_fd_sc_hd__a2111o_4
+sky130_fd_sc_hd__a2111oi_0
+sky130_fd_sc_hd__a2111oi_1
+sky130_fd_sc_hd__a2111oi_2
+sky130_fd_sc_hd__a2111oi_4
+sky130_fd_sc_hd__and2_0
+sky130_fd_sc_hd__and2_1
+sky130_fd_sc_hd__and2_4
+sky130_fd_sc_hd__and2b_1
+sky130_fd_sc_hd__and2b_4
+sky130_fd_sc_hd__and3_1
+sky130_fd_sc_hd__and3b_1
+sky130_fd_sc_hd__and3b_4
+sky130_fd_sc_hd__and4_1
+sky130_fd_sc_hd__and4_2
+sky130_fd_sc_hd__and4_4
+sky130_fd_sc_hd__and4b_1
+sky130_fd_sc_hd__and4b_2
+sky130_fd_sc_hd__and4b_4
+sky130_fd_sc_hd__and4bb_1
+sky130_fd_sc_hd__and4bb_4
+sky130_fd_sc_hd__buf_1
+sky130_fd_sc_hd__buf_16
+sky130_fd_sc_hd__bufbuf_8
+sky130_fd_sc_hd__bufbuf_16
+sky130_fd_sc_hd__bufinv_8
+sky130_fd_sc_hd__bufinv_16
+sky130_fd_sc_hd__clkdlybuf4s15_1
+sky130_fd_sc_hd__clkdlybuf4s15_2
+sky130_fd_sc_hd__clkdlybuf4s18_1
+sky130_fd_sc_hd__clkdlybuf4s18_2
+sky130_fd_sc_hd__clkdlybuf4s25_2
+sky130_fd_sc_hd__clkdlybuf4s50_1
+sky130_fd_sc_hd__clkdlybuf4s50_2
+sky130_fd_sc_hd__clkinv_1
+sky130_fd_sc_hd__clkinv_2
+sky130_fd_sc_hd__clkinv_4
+sky130_fd_sc_hd__clkinv_8
+sky130_fd_sc_hd__clkinv_16
+sky130_fd_sc_hd__clkinvlp_2
+sky130_fd_sc_hd__clkinvlp_4
+sky130_fd_sc_hd__decap_12
+sky130_fd_sc_hd__dfbbn_1
+sky130_fd_sc_hd__dfbbn_2
+sky130_fd_sc_hd__dfbbp_1
+sky130_fd_sc_hd__dfrbp_1
+sky130_fd_sc_hd__dfrbp_2
+sky130_fd_sc_hd__dfrtn_1
+sky130_fd_sc_hd__dfrtp_1
+sky130_fd_sc_hd__dfrtp_4
+sky130_fd_sc_hd__dfsbp_1
+sky130_fd_sc_hd__dfsbp_2
+sky130_fd_sc_hd__dfstp_1
+sky130_fd_sc_hd__dfstp_2
+sky130_fd_sc_hd__dfstp_4
+sky130_fd_sc_hd__dfxbp_1
+sky130_fd_sc_hd__dfxbp_2
+sky130_fd_sc_hd__dfxtp_1
+sky130_fd_sc_hd__dlclkp_1
+sky130_fd_sc_hd__dlclkp_2
+sky130_fd_sc_hd__dlclkp_4
+sky130_fd_sc_hd__dlrbn_1
+sky130_fd_sc_hd__dlrbn_2
+sky130_fd_sc_hd__dlrbp_1
+sky130_fd_sc_hd__dlrbp_2
+sky130_fd_sc_hd__dlrtn_1
+sky130_fd_sc_hd__dlrtn_2
+sky130_fd_sc_hd__dlrtn_4
+sky130_fd_sc_hd__dlrtp_1
+sky130_fd_sc_hd__dlrtp_2
+sky130_fd_sc_hd__dlrtp_4
+sky130_fd_sc_hd__dlxbn_1
+sky130_fd_sc_hd__dlxbn_2
+sky130_fd_sc_hd__dlxbp_1
+sky130_fd_sc_hd__dlxtn_1
+sky130_fd_sc_hd__dlxtn_2
+sky130_fd_sc_hd__dlxtn_4
+sky130_fd_sc_hd__dlxtp_1
+sky130_fd_sc_hd__dlygate4sd1_1
+sky130_fd_sc_hd__dlygate4sd2_1
+sky130_fd_sc_hd__dlygate4sd3_1
+sky130_fd_sc_hd__dlymetal6s2s_1
+sky130_fd_sc_hd__dlymetal6s4s_1
+sky130_fd_sc_hd__dlymetal6s6s_1
+sky130_fd_sc_hd__ebufn_1
+sky130_fd_sc_hd__ebufn_2
+sky130_fd_sc_hd__ebufn_4
+sky130_fd_sc_hd__ebufn_8
+sky130_fd_sc_hd__edfxbp_1
+sky130_fd_sc_hd__edfxtp_1
+sky130_fd_sc_hd__einvn_0
+sky130_fd_sc_hd__einvn_1
+sky130_fd_sc_hd__einvn_2
+sky130_fd_sc_hd__einvn_4
+sky130_fd_sc_hd__einvn_8
+sky130_fd_sc_hd__einvp_1
+sky130_fd_sc_hd__einvp_2
+sky130_fd_sc_hd__einvp_4
+sky130_fd_sc_hd__einvp_8
+sky130_fd_sc_hd__fa_1
+sky130_fd_sc_hd__fa_2
+sky130_fd_sc_hd__fa_4
+sky130_fd_sc_hd__fah_1
+sky130_fd_sc_hd__fahcin_1
+sky130_fd_sc_hd__fahcon_1
+sky130_fd_sc_hd__fill_4
+sky130_fd_sc_hd__fill_8
+sky130_fd_sc_hd__ha_1
+sky130_fd_sc_hd__ha_2
+sky130_fd_sc_hd__ha_4
+sky130_fd_sc_hd__inv_1
+sky130_fd_sc_hd__inv_4
+sky130_fd_sc_hd__inv_6
+sky130_fd_sc_hd__inv_12
+sky130_fd_sc_hd__inv_16
+sky130_fd_sc_hd__lpflow_bleeder_1
+sky130_fd_sc_hd__lpflow_clkbufkapwr_1
+sky130_fd_sc_hd__lpflow_clkbufkapwr_2
+sky130_fd_sc_hd__lpflow_clkbufkapwr_4
+sky130_fd_sc_hd__lpflow_clkbufkapwr_8
+sky130_fd_sc_hd__lpflow_clkbufkapwr_16
+sky130_fd_sc_hd__lpflow_clkinvkapwr_1
+sky130_fd_sc_hd__lpflow_clkinvkapwr_2
+sky130_fd_sc_hd__lpflow_clkinvkapwr_4
+sky130_fd_sc_hd__lpflow_clkinvkapwr_8
+sky130_fd_sc_hd__lpflow_clkinvkapwr_16
+sky130_fd_sc_hd__lpflow_decapkapwr_3
+sky130_fd_sc_hd__lpflow_decapkapwr_4
+sky130_fd_sc_hd__lpflow_decapkapwr_6
+sky130_fd_sc_hd__lpflow_decapkapwr_8
+sky130_fd_sc_hd__lpflow_decapkapwr_12
+sky130_fd_sc_hd__lpflow_inputiso0n_1
+sky130_fd_sc_hd__lpflow_inputiso0p_1
+sky130_fd_sc_hd__lpflow_inputiso1n_1
+sky130_fd_sc_hd__lpflow_inputiso1p_1
+sky130_fd_sc_hd__lpflow_inputisolatch_1
+sky130_fd_sc_hd__lpflow_isobufsrc_1
+sky130_fd_sc_hd__lpflow_isobufsrc_2
+sky130_fd_sc_hd__lpflow_isobufsrc_4
+sky130_fd_sc_hd__lpflow_isobufsrc_8
+sky130_fd_sc_hd__lpflow_isobufsrc_16
+sky130_fd_sc_hd__lpflow_isobufsrckapwr_16
+sky130_fd_sc_hd__lpflow_lsbuf_lh_hl_isowell_tap_1
+sky130_fd_sc_hd__lpflow_lsbuf_lh_hl_isowell_tap_2
+sky130_fd_sc_hd__lpflow_lsbuf_lh_hl_isowell_tap_4
+sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_4
+sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_tap_1
+sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_tap_2
+sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_tap_4
+sky130_fd_sc_hd__macro_sparecell
+sky130_fd_sc_hd__maj3_1
+sky130_fd_sc_hd__maj3_2
+sky130_fd_sc_hd__maj3_4
+sky130_fd_sc_hd__mux2_2
+sky130_fd_sc_hd__mux2_4
+sky130_fd_sc_hd__mux2i_1
+sky130_fd_sc_hd__mux2i_2
+sky130_fd_sc_hd__mux2i_4
+sky130_fd_sc_hd__mux4_1
+sky130_fd_sc_hd__mux4_2
+sky130_fd_sc_hd__mux4_4
+sky130_fd_sc_hd__nand2_1
+sky130_fd_sc_hd__nand2_4
+sky130_fd_sc_hd__nand2_8
+sky130_fd_sc_hd__nand2b_1
+sky130_fd_sc_hd__nand2b_4
+sky130_fd_sc_hd__nand3_1
+sky130_fd_sc_hd__nand3b_1
+sky130_fd_sc_hd__nand3b_4
+sky130_fd_sc_hd__nand4_1
+sky130_fd_sc_hd__nand4_2
+sky130_fd_sc_hd__nand4_4
+sky130_fd_sc_hd__nand4b_1
+sky130_fd_sc_hd__nand4b_2
+sky130_fd_sc_hd__nand4b_4
+sky130_fd_sc_hd__nand4bb_1
+sky130_fd_sc_hd__nand4bb_2
+sky130_fd_sc_hd__nand4bb_4
+sky130_fd_sc_hd__nor2_1
+sky130_fd_sc_hd__nor2_4
+sky130_fd_sc_hd__nor2_8
+sky130_fd_sc_hd__nor2b_1
+sky130_fd_sc_hd__nor2b_2
+sky130_fd_sc_hd__nor2b_4
+sky130_fd_sc_hd__nor3_1
+sky130_fd_sc_hd__nor3_4
+sky130_fd_sc_hd__nor3b_1
+sky130_fd_sc_hd__nor3b_2
+sky130_fd_sc_hd__nor4_1
+sky130_fd_sc_hd__nor4b_1
+sky130_fd_sc_hd__nor4b_2
+sky130_fd_sc_hd__nor4b_4
+sky130_fd_sc_hd__nor4bb_1
+sky130_fd_sc_hd__nor4bb_2
+sky130_fd_sc_hd__nor4bb_4
+sky130_fd_sc_hd__o2bb2a_1
+sky130_fd_sc_hd__o2bb2a_4
+sky130_fd_sc_hd__o2bb2ai_1
+sky130_fd_sc_hd__o2bb2ai_2
+sky130_fd_sc_hd__o2bb2ai_4
+sky130_fd_sc_hd__o21a_1
+sky130_fd_sc_hd__o21a_4
+sky130_fd_sc_hd__o21ai_0
+sky130_fd_sc_hd__o21ai_1
+sky130_fd_sc_hd__o21ai_4
+sky130_fd_sc_hd__o21ba_1
+sky130_fd_sc_hd__o21ba_4
+sky130_fd_sc_hd__o21bai_1
+sky130_fd_sc_hd__o21bai_4
+sky130_fd_sc_hd__o22a_1
+sky130_fd_sc_hd__o22a_4
+sky130_fd_sc_hd__o22ai_1
+sky130_fd_sc_hd__o22ai_2
+sky130_fd_sc_hd__o22ai_4
+sky130_fd_sc_hd__o31a_1
+sky130_fd_sc_hd__o31a_4
+sky130_fd_sc_hd__o31ai_1
+sky130_fd_sc_hd__o31ai_2
+sky130_fd_sc_hd__o32a_1
+sky130_fd_sc_hd__o32a_2
+sky130_fd_sc_hd__o32a_4
+sky130_fd_sc_hd__o32ai_1
+sky130_fd_sc_hd__o32ai_2
+sky130_fd_sc_hd__o32ai_4
+sky130_fd_sc_hd__o41a_1
+sky130_fd_sc_hd__o41a_2
+sky130_fd_sc_hd__o41a_4
+sky130_fd_sc_hd__o41ai_1
+sky130_fd_sc_hd__o41ai_2
+sky130_fd_sc_hd__o41ai_4
+sky130_fd_sc_hd__o211a_1
+sky130_fd_sc_hd__o211a_4
+sky130_fd_sc_hd__o211ai_1
+sky130_fd_sc_hd__o211ai_4
+sky130_fd_sc_hd__o221a_1
+sky130_fd_sc_hd__o221a_4
+sky130_fd_sc_hd__o221ai_1
+sky130_fd_sc_hd__o221ai_2
+sky130_fd_sc_hd__o221ai_4
+sky130_fd_sc_hd__o311a_1
+sky130_fd_sc_hd__o311a_4
+sky130_fd_sc_hd__o311ai_0
+sky130_fd_sc_hd__o311ai_1
+sky130_fd_sc_hd__o311ai_2
+sky130_fd_sc_hd__o311ai_4
+sky130_fd_sc_hd__o2111a_1
+sky130_fd_sc_hd__o2111a_2
+sky130_fd_sc_hd__o2111a_4
+sky130_fd_sc_hd__o2111ai_1
+sky130_fd_sc_hd__o2111ai_2
+sky130_fd_sc_hd__o2111ai_4
+sky130_fd_sc_hd__or2_0
+sky130_fd_sc_hd__or2_1
+sky130_fd_sc_hd__or2_4
+sky130_fd_sc_hd__or2b_1
+sky130_fd_sc_hd__or2b_2
+sky130_fd_sc_hd__or2b_4
+sky130_fd_sc_hd__or3_1
+sky130_fd_sc_hd__or3_4
+sky130_fd_sc_hd__or3b_1
+sky130_fd_sc_hd__or4_1
+sky130_fd_sc_hd__or4b_1
+sky130_fd_sc_hd__or4b_4
+sky130_fd_sc_hd__or4bb_1
+sky130_fd_sc_hd__or4bb_4
+sky130_fd_sc_hd__probe_p_8
+sky130_fd_sc_hd__probec_p_8
+sky130_fd_sc_hd__sdfbbn_1
+sky130_fd_sc_hd__sdfbbn_2
+sky130_fd_sc_hd__sdfbbp_1
+sky130_fd_sc_hd__sdfrbp_1
+sky130_fd_sc_hd__sdfrbp_2
+sky130_fd_sc_hd__sdfrtn_1
+sky130_fd_sc_hd__sdfrtp_1
+sky130_fd_sc_hd__sdfrtp_2
+sky130_fd_sc_hd__sdfrtp_4
+sky130_fd_sc_hd__sdfsbp_1
+sky130_fd_sc_hd__sdfsbp_2
+sky130_fd_sc_hd__sdfstp_1
+sky130_fd_sc_hd__sdfstp_2
+sky130_fd_sc_hd__sdfstp_4
+sky130_fd_sc_hd__sdfxbp_1
+sky130_fd_sc_hd__sdfxbp_2
+sky130_fd_sc_hd__sdfxtp_1
+sky130_fd_sc_hd__sdfxtp_2
+sky130_fd_sc_hd__sdfxtp_4
+sky130_fd_sc_hd__sdlclkp_1
+sky130_fd_sc_hd__sdlclkp_2
+sky130_fd_sc_hd__sdlclkp_4
+sky130_fd_sc_hd__sedfxbp_1
+sky130_fd_sc_hd__sedfxbp_2
+sky130_fd_sc_hd__sedfxtp_1
+sky130_fd_sc_hd__sedfxtp_2
+sky130_fd_sc_hd__sedfxtp_4
+sky130_fd_sc_hd__tap_1
+sky130_fd_sc_hd__tap_2
+sky130_fd_sc_hd__tapvgnd2_1
+sky130_fd_sc_hd__tapvgnd_1
+sky130_fd_sc_hd__xnor2_1
+sky130_fd_sc_hd__xnor2_4
+sky130_fd_sc_hd__xnor3_1
+sky130_fd_sc_hd__xnor3_2
+sky130_fd_sc_hd__xnor3_4
+sky130_fd_sc_hd__xor2_1
+sky130_fd_sc_hd__xor2_4
+sky130_fd_sc_hd__xor3_1
+sky130_fd_sc_hd__xor3_2
+sky130_fd_sc_hd__xor3_4
+cpu_test
+** WARN** [679] specify paths in top level module sky130_fd_sc_hd__inv_4 ignored - should be in library
+
+T=         0.0 ns  rst_=1  halt=x  load_ir=x  state=xxx
+T=        15.0 ns  rst_=0  halt=0  load_ir=0  state=000
+T=        35.0 ns  rst_=1  halt=0  load_ir=0  state=000
+T=        50.0 ns  rst_=1  halt=0  load_ir=0  state=001
+                  61 Reading cpu_test.cpu1.sram_macro0 addr0=0000000000 dout0=00000000
+                  61 Reading cpu_test.cpu1.sram_macro2 addr0=0000000000 dout0=xxxxxxxx
+                  61 Reading cpu_test.cpu1.sram_macro4 addr0=0000000000 dout0=xxxxxxxx
+                  61 Reading cpu_test.cpu1.sram_macro1 addr0=0000000000 dout0=xxxxxxxx
+                  61 Reading cpu_test.cpu1.sram_macro5 addr0=0000000000 dout0=xxxxxxxx
+                  61 Reading cpu_test.cpu1.sram_macro3 addr0=0000000000 dout0=xxxxxxxx
+                  61 Reading cpu_test.cpu1.sram_macro7 addr0=0000000000 dout0=xxxxxxxx
+                  61 Reading cpu_test.cpu1.sram_macro6 addr0=0000000000 dout0=xxxxxxxx
+T=        70.0 ns  rst_=1  halt=0  load_ir=1  state=010
+                  81 Reading cpu_test.cpu1.sram_macro0 addr0=0000000000 dout0=00000000
+                  81 Reading cpu_test.cpu1.sram_macro2 addr0=0000000000 dout0=xxxxxxxx
+                  81 Reading cpu_test.cpu1.sram_macro4 addr0=0000000000 dout0=xxxxxxxx
+                  81 Reading cpu_test.cpu1.sram_macro1 addr0=0000000000 dout0=xxxxxxxx
+                  81 Reading cpu_test.cpu1.sram_macro5 addr0=0000000000 dout0=xxxxxxxx
+                  81 Reading cpu_test.cpu1.sram_macro3 addr0=0000000000 dout0=xxxxxxxx
+                  81 Reading cpu_test.cpu1.sram_macro7 addr0=0000000000 dout0=xxxxxxxx
+                  81 Reading cpu_test.cpu1.sram_macro6 addr0=0000000000 dout0=xxxxxxxx
+T=        90.0 ns  rst_=1  halt=0  load_ir=1  state=011
+                 101 Reading cpu_test.cpu1.sram_macro0 addr0=0000000000 dout0=00000000
+                 101 Reading cpu_test.cpu1.sram_macro2 addr0=0000000000 dout0=xxxxxxxx
+                 101 Reading cpu_test.cpu1.sram_macro4 addr0=0000000000 dout0=xxxxxxxx
+                 101 Reading cpu_test.cpu1.sram_macro1 addr0=0000000000 dout0=xxxxxxxx
+                 101 Reading cpu_test.cpu1.sram_macro5 addr0=0000000000 dout0=xxxxxxxx
+                 101 Reading cpu_test.cpu1.sram_macro3 addr0=0000000000 dout0=xxxxxxxx
+                 101 Reading cpu_test.cpu1.sram_macro7 addr0=0000000000 dout0=xxxxxxxx
+                 101 Reading cpu_test.cpu1.sram_macro6 addr0=0000000000 dout0=xxxxxxxx
+       110.0 ns    Halt asserted.
+
+CPU TEST 1 PASSED (halt asserted at        110.0 ns)
+Halted at location **tb_cpu_cvc.sv(108) time 110000 ps from call to $finish.
+  There were 0 error(s), 494 warning(s), and 7382 inform(s).
